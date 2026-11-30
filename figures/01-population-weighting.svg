@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="561.6pt" height="237.6pt" viewBox="0 0 561.6 237.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-30T03:17:08.075407</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 237.6 
+L 561.6 237.6 
+L 561.6 0 
+L 0 0 
+z
+" style="fill: #1d272d"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.139615 202.307885 
+L 277.79976 202.307885 
+L 277.79976 23.358521 
+L 42.139615 23.358521 
+z
+" style="fill: #1d272d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 52.85144 202.307885 
+L 128.870841 202.307885 
+L 128.870841 122.419776 
+L 52.85144 122.419776 
+z
+" clip-path="url(#pa8029c99ac)" style="fill: #91c9c1"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 191.068534 202.307885 
+L 267.087935 202.307885 
+L 267.087935 122.419776 
+L 191.068534 122.419776 
+z
+" clip-path="url(#pa8029c99ac)" style="fill: #dfa96e"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m85b0dec10f" d="M 0 0 
+L 0 3.5 
+" style="stroke: #e1e5e7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m85b0dec10f" x="90.861141" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="90.861141" y="217.666166" transform="rotate(-0 90.861141 217.666166)">10</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m85b0dec10f" x="229.078234" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="229.078234" y="217.666166" transform="rotate(-0 229.078234 217.666166)">90</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="159.969687" y="232.312104" transform="rotate(-0 159.969687 232.312104)">Molar mass (kg/mol)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <defs>
+       <path id="m503c64474b" d="M 0 0 
+L -3.5 0 
+" style="stroke: #e1e5e7; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m503c64474b" x="42.139615" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="35.139615" y="206.487026" transform="rotate(-0 35.139615 206.487026)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m503c64474b" x="42.139615" y="122.419776" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="35.139615" y="126.598917" transform="rotate(-0 35.139615 126.598917)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m503c64474b" x="42.139615" y="42.531667" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="35.139615" y="46.710808" transform="rotate(-0 35.139615 46.710808)">1</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="11.358521" y="112.833203" transform="rotate(-90 11.358521 112.833203)">Fraction</text>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 42.139615 202.307885 
+L 42.139615 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 277.79976 202.307885 
+L 277.79976 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 42.139615 202.307885 
+L 277.79976 202.307885 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 42.139615 23.358521 
+L 277.79976 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_8">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="90.861141" y="116.827609" transform="rotate(-0 90.861141 116.827609)">0.5</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="229.078234" y="116.827609" transform="rotate(-0 229.078234 116.827609)">0.5</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="159.969687" y="11.358521" transform="rotate(-0 159.969687 11.358521)">Select a chain by number</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_9">
+    <path d="M 322.939615 202.307885 
+L 558.59976 202.307885 
+L 558.59976 23.358521 
+L 322.939615 23.358521 
+z
+" style="fill: #1d272d"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 333.65144 202.307885 
+L 409.670841 202.307885 
+L 409.670841 186.330263 
+L 333.65144 186.330263 
+z
+" clip-path="url(#p857ed83eff)" style="fill: #91c9c1"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 471.868534 202.307885 
+L 547.887935 202.307885 
+L 547.887935 58.509289 
+L 471.868534 58.509289 
+z
+" clip-path="url(#p857ed83eff)" style="fill: #dfa96e"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_3">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m85b0dec10f" x="371.661141" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="371.661141" y="217.666166" transform="rotate(-0 371.661141 217.666166)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m85b0dec10f" x="509.878234" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="509.878234" y="217.666166" transform="rotate(-0 509.878234 217.666166)">90</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="440.769687" y="232.312104" transform="rotate(-0 440.769687 232.312104)">Molar mass (kg/mol)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m503c64474b" x="322.939615" y="202.307885" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="315.939615" y="206.487026" transform="rotate(-0 315.939615 206.487026)">0</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m503c64474b" x="322.939615" y="122.419776" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="315.939615" y="126.598917" transform="rotate(-0 315.939615 126.598917)">0.5</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m503c64474b" x="322.939615" y="42.531667" style="fill: #e1e5e7; stroke: #e1e5e7; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: end" x="315.939615" y="46.710808" transform="rotate(-0 315.939615 46.710808)">1</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="292.158521" y="112.833203" transform="rotate(-90 292.158521 112.833203)">Fraction</text>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 322.939615 202.307885 
+L 322.939615 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 558.59976 202.307885 
+L 558.59976 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 322.939615 202.307885 
+L 558.59976 202.307885 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 322.939615 23.358521 
+L 558.59976 23.358521 
+" style="fill: none; stroke: #7e8d96; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="371.661141" y="180.738096" transform="rotate(-0 371.661141 180.738096)">0.1</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="509.878234" y="52.917122" transform="rotate(-0 509.878234 52.917122)">0.9</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #e1e5e7; font: 11px 'DejaVu Sans'; text-anchor: middle" x="440.769687" y="11.358521" transform="rotate(-0 440.769687 11.358521)">Select material by mass</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa8029c99ac">
+   <rect x="42.139615" y="23.358521" width="235.660145" height="178.949364"/>
+  </clipPath>
+  <clipPath id="p857ed83eff">
+   <rect x="322.939615" y="23.358521" width="235.660145" height="178.949364"/>
+  </clipPath>
+ </defs>
+</svg>

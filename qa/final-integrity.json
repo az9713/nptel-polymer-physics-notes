@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "scope": "Final HTML/Markdown TeX and control bytes; local files/fragments; complete source spine; final offline index only. Chapter rendering is in modules-12-16-final and historical receipts.",
+  "parity": [
+    {
+      "page": "01-populations.html",
+      "formulas": 92,
+      "exact_sequence": true
+    },
+    {
+      "page": "02-random-walks.html",
+      "formulas": 200,
+      "exact_sequence": true
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "formulas": 153,
+      "exact_sequence": true
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "formulas": 189,
+      "exact_sequence": true
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "formulas": 304,
+      "exact_sequence": true
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "formulas": 266,
+      "exact_sequence": true
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "formulas": 261,
+      "exact_sequence": true
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "formulas": 270,
+      "exact_sequence": true
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "formulas": 244,
+      "exact_sequence": true
+    },
+    {
+      "page": "10-rouse.html",
+      "formulas": 193,
+      "exact_sequence": true
+    },
+    {
+      "page": "11-zimm.html",
+      "formulas": 168,
+      "exact_sequence": true
+    },
+    {
+      "page": "12-continuum.html",
+      "formulas": 160,
+      "exact_sequence": true
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "formulas": 143,
+      "exact_sequence": true
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "formulas": 117,
+      "exact_sequence": true
+    },
+    {
+      "page": "15-entanglements.html",
+      "formulas": 130,
+      "exact_sequence": true
+    },
+    {
+      "page": "16-rheology.html",
+      "formulas": 189,
+      "exact_sequence": true
+    }
+  ],
+  "local_links_checked": 492,
+  "index_cases": [
+    {
+      "width": 1440,
+      "complete_modules": 16,
+      "lecture_note_links": 60,
+      "overflow": false,
+      "remote_requests": []
+    },
+    {
+      "width": 390,
+      "complete_modules": 16,
+      "lecture_note_links": 60,
+      "overflow": false,
+      "remote_requests": []
+    }
+  ]
+}

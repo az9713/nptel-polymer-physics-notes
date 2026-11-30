@@ -1,0 +1,49 @@
+{
+  "parallel_plate": {
+    "radius_m": 0.02,
+    "gap_m": 0.001,
+    "angular_velocity_s": 2.0,
+    "torque_Nm": 0.001507964473723101,
+    "recovered_viscosity_Pas": 3.0000000000000004
+  },
+  "power_law": {
+    "index": 0.6,
+    "true_rim_stress_Pa": 45.730505192732615,
+    "incorrect_newtonian_rim_Pa": 50.81167243636956
+  },
+  "maxwell": {
+    "g_Pa": 120.0,
+    "lambda_s": 0.7,
+    "equilibrium_Pa": 30.0,
+    "solvent_Pas": 0.2,
+    "frequency_rads": 2.0,
+    "amplitude": 0.01,
+    "analytic_moduli_Pa": [
+      109.45945945945945,
+      57.15675675675676
+    ],
+    "ode_fit_moduli_Pa": [
+      109.45945945919341,
+      57.15675675921122
+    ],
+    "loop_energy_Jm3": 0.017956324713775697,
+    "analytic_loop_energy_Jm3": 0.017956324713004578
+  },
+  "finite_band": {
+    "frequency_rads": [
+      0.1,
+      10.0
+    ],
+    "fast_mode_moduli_Pa": [
+      100.0,
+      1000.0
+    ],
+    "fast_times_s": [
+      0.0001,
+      1e-05
+    ],
+    "same_fast_viscosity_Pas": 0.01,
+    "max_relative_complex_difference": 9.043965530899444e-07
+  },
+  "checks": "radial torque integral; non-Newtonian rim correction; Maxwell ODE vs fitted quadratures vs Fourier integrals; cycle work; startup element partition; finite-band ambiguity"
+}

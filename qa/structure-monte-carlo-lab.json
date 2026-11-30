@@ -1,0 +1,83 @@
+{
+  "checks_passed": true,
+  "finite_gaussian_rg2": 16.831683168316832,
+  "homometric_pair_distances": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17
+  ],
+  "homometric_gyration_variance": 37.88888888888889,
+  "asymmetric_proposal_wrong_stationarity_residual": 0.09000000000000002,
+  "correct_transition_matrix": [
+    [
+      0.62,
+      0.17999999999999997,
+      0.2
+    ],
+    [
+      0.3,
+      0.43333333333333335,
+      0.2666666666666667
+    ],
+    [
+      0.5000000000000001,
+      0.4,
+      0.09999999999999987
+    ]
+  ],
+  "rejection_example_stationary_probabilities": [
+    0.8,
+    0.2
+  ],
+  "rejection_example_accepted_only_probabilities": [
+    0.5,
+    0.5
+  ],
+  "wrapped_rg_squared": 20.282222222222227,
+  "unwrapped_rg_squared": 0.05999999999999992,
+  "lj_at_2p5_sigma_unshifted": -0.016316891136,
+  "harmonic_runs": [
+    {
+      "delta": 0.15,
+      "acceptance": 0.9847833333333333,
+      "mean_x_squared": 1.0061802910138968,
+      "batch_standard_error": 0.07225095503846934,
+      "tau_integrated_estimate": 433.7027346047931,
+      "effective_samples_estimate": 276.6872109057571,
+      "samples": 240000,
+      "burn": 15000
+    },
+    {
+      "delta": 2.0,
+      "acceptance": 0.8039291666666667,
+      "mean_x_squared": 1.005902757448529,
+      "batch_standard_error": 0.00976783621850959,
+      "tau_integrated_estimate": 5.430251013905275,
+      "effective_samples_estimate": 22098.425964603717,
+      "samples": 240000,
+      "burn": 15000
+    },
+    {
+      "delta": 15.0,
+      "acceptance": 0.21194166666666667,
+      "mean_x_squared": 0.9998120080524983,
+      "batch_standard_error": 0.008363733363942482,
+      "tau_integrated_estimate": 4.162547797091022,
+      "effective_samples_estimate": 28828.49779739742,
+      "samples": 240000,
+      "burn": 15000
+    }
+  ]
+}

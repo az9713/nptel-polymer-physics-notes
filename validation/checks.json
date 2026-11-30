@@ -1,0 +1,324 @@
+{
+  "status": "passed",
+  "failures": [],
+  "lectures": 60,
+  "modules": 16,
+  "chapters": [
+    {
+      "path": "chapters/01-populations.html",
+      "lectures": [
+        1,
+        2,
+        3
+      ],
+      "solutions": 6,
+      "tex_segments": 140,
+      "sha256": "3955db6917b378a4c32caeb59ed8dd56ee297cb94199593bff4e741511611f9e"
+    },
+    {
+      "path": "chapters/02-random-walks.html",
+      "lectures": [
+        4,
+        5,
+        6
+      ],
+      "solutions": 6,
+      "tex_segments": 200,
+      "sha256": "3b6128de35a236ede88e5517320dd463c36f4d14cafb3cd4d1d8bc1874a6ee4f"
+    },
+    {
+      "path": "chapters/03-semiflexible-gaussian.html",
+      "lectures": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "solutions": 6,
+      "tex_segments": 153,
+      "sha256": "97fd051f965f81607fbccf4123a32638523fcb52290e911e7f0bc5f07b47c91b"
+    },
+    {
+      "path": "chapters/04-elasticity-size.html",
+      "lectures": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "solutions": 6,
+      "tex_segments": 195,
+      "sha256": "40d7cfecdbf2c948799d79ce48cdd6b96f8720169b6e01b4ad951fba36fe4529"
+    },
+    {
+      "path": "chapters/05-solvent-scaling.html",
+      "lectures": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "solutions": 8,
+      "tex_segments": 307,
+      "sha256": "3e757f8da581c46866dee5c59700b60c9aa58e0db1e6384f7df2a3c8f07a300e"
+    },
+    {
+      "path": "chapters/06-structure-monte-carlo.html",
+      "lectures": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "solutions": 9,
+      "tex_segments": 270,
+      "sha256": "812a42c7c1ab6a6e2f2f26d394dc3f1b02df774db29db949b858bd5b90d6b3e9"
+    },
+    {
+      "path": "chapters/07-thermodynamics.html",
+      "lectures": [
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "solutions": 9,
+      "tex_segments": 261,
+      "sha256": "459ff2a630997067838ac221c8251fc8f3e4bbbfb190c7cc6ae8ba55f426dcd3"
+    },
+    {
+      "path": "chapters/08-phase-behavior.html",
+      "lectures": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "solutions": 9,
+      "tex_segments": 270,
+      "sha256": "a16153b2c30f333acd363fa75ef5e75795c335ee45157e373b44e7e7318b381c"
+    },
+    {
+      "path": "chapters/09-brownian-motion.html",
+      "lectures": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "solutions": 9,
+      "tex_segments": 244,
+      "sha256": "ba768d76bce919dc97d43102007e602c5d6c7785a516906e4fdf263ec91fd992"
+    },
+    {
+      "path": "chapters/10-rouse.html",
+      "lectures": [
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "solutions": 9,
+      "tex_segments": 193,
+      "sha256": "54d1f08e073ae92a0db459cf3186d21860acc4d48c0db9e7f5d21b74342011b0"
+    },
+    {
+      "path": "chapters/11-zimm.html",
+      "lectures": [
+        46,
+        47
+      ],
+      "solutions": 8,
+      "tex_segments": 168,
+      "sha256": "55be176e75533925e8a7215ea5920e74a3ae0d921fc4c0158942c6a7558a5508"
+    },
+    {
+      "path": "chapters/12-continuum.html",
+      "lectures": [
+        48,
+        49
+      ],
+      "solutions": 7,
+      "tex_segments": 168,
+      "sha256": "9a2eb5f0f36319193249aa829fb5c42d0cfbbef257f8b97d3cddc2d656363cac"
+    },
+    {
+      "path": "chapters/13-rubber-networks.html",
+      "lectures": [
+        50,
+        51
+      ],
+      "solutions": 7,
+      "tex_segments": 145,
+      "sha256": "130ed771980ed2b16a3f69a261443e835e5b93db8b42121970d859f555d4af58"
+    },
+    {
+      "path": "chapters/14-microscopic-stress.html",
+      "lectures": [
+        52,
+        53
+      ],
+      "solutions": 7,
+      "tex_segments": 118,
+      "sha256": "ff323f881af4f6364c8968113250bcbb0ed9e6f0f2397fe9dc7a686e008fc9a2"
+    },
+    {
+      "path": "chapters/15-entanglements.html",
+      "lectures": [
+        54,
+        55
+      ],
+      "solutions": 8,
+      "tex_segments": 134,
+      "sha256": "f897cd1233945c52b86ae18a55909339aa2d6680e688a946577ef4f8e4c30924"
+    },
+    {
+      "path": "chapters/16-rheology.html",
+      "lectures": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "solutions": 9,
+      "tex_segments": 193,
+      "sha256": "cf3fee4940212b7abd13c69930353bb9cfb2b5a3d407605951f16ea36156aebf"
+    }
+  ],
+  "total_solutions": 123,
+  "total_tex_segments": 3159,
+  "laboratories": [
+    {
+      "path": "labs/brownian_motion.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"passed\": true,\n  \"deterministic_lags\": 7,\n  \"independent_endpoint_ensembles\": 7,\n  \"physical_example\": {\n    \"mass_kg\": 5.235987755982988e-16,\n    \"friction_kg_per_s\": 9.424777960769378e-09,\n    \"tau_s\": 5.555555555555556e-08,\n    \"D_um2_per_s\": 0.43947422604976444,\n    \"thermal_speed_m_per_s\": 0.002812567522548705,\n    \"one_second_rms_um\": 0.9375224814739428,\n    \"trap_tau_s_at_1e-6_N_per_m\": 0.00942477796076938,\n    \"trap_position_rms_nm\": 64.35795988065502,\n    \"naive_D_with_localization_um2_per_s\": 0.5294742260497645\n  }\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/continuum.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"checks_passed\": true,\n  \"rotation_angle_degrees\": 60,\n  \"rigid_rotation_green_strain_norm\": 1.0517625158662839e-17,\n  \"rigid_rotation_linearized_strain_norm\": 0.7071067811865474,\n  \"test_F\": [\n    [\n      1.2,\n      0.3,\n      0.1\n    ],\n    [\n      0.0,\n      0.9,\n      0.2\n    ],\n    [\n      0.0,\n      0.0,\n      1.05\n    ]\n  ],\n  \"J\": 1.1340000000000001,\n  \"max_energy_gradient_error\": 2.506845217520315e-10,\n  \"reference_virtual_power\": 0.15666268079583406,\n  \"current_virtual_power\": 0.15666268079583406,\n  \"sequential_shear_F\": [\n    [\n      1.0,\n      0.8,\n      0.0\n    ],\n    [\n      0.6,\n      1.48,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"reversed_shear_F\": [\n    [\n      1.48,\n      0.8,\n      0.0\n    ],\n    [\n      0.6,\n      1.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"closed_surface_net_force\": [\n    0.0,\n    -5.551115123125783e-17,\n    0.0\n  ],\n  \"nonzero_stress_norm\": 4.009987531152684,\n  \"incompressible_simple_shear_stress\": [\n    [\n      2.88,\n      2.4,\n      0.0\n    ],\n    [\n      2.4,\n      0.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      0.0\n    ]\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/elasticity_size.py",
+      "returncode": 0,
+      "stdout_tail": "Extension 0.1: force=0.301817149; Gaussian=0.300000000\nExtension 0.5: force=1.796755985; Gaussian=1.500000000\nExtension 0.8: force=4.997720567; Gaussian=2.400000000\nCorrect sampler diagonal second moments: [0.33358868 0.3321143  0.33429703]\nBiased uniform-polar sampler z second moment: 0.49947045634514614\nIdeal Rg squared: exact=6.829268, sampled=6.820157, SE=0.027459\nScattering-weighted effective molar mass, kg/mol: 89.02439024390245\nAll sampling, geometry, invariance and finite-extension checks passed.\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/entanglements.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"rouse_reciprocal_eigenvalue_errors\": [\n    1.1102230246251565e-16,\n    2.220446049250313e-16,\n    0.0,\n    2.2737367544323206e-13\n  ],\n  \"fd_points\": 300,\n  \"interval_length\": 1.0,\n  \"contour_diffusivity\": 0.10132118364233778,\n  \"tau_d\": 1.0,\n  \"test_times\": [\n    0.01,\n    0.05,\n    0.2,\n    1.0,\n    3.0\n  ],\n  \"analytical_survival\": [\n    0.9281651511499336,\n    0.8393723948178284,\n    0.67874489218983,\n    0.29820295802887153,\n    0.04035587757708103\n  ],\n  \"finite_difference_survival\": [\n    0.9281162262354973,\n    0.8393505209023374,\n    0.6787339566781329,\n    0.29820025739903855,\n    0.040356243917028245\n  ],\n  \"max_survival_error\": 4.8924914436310196e-05,\n  \"mean_exit_fd\": 0.8224579555217344,\n  \"mean_exit_spectral\": 0.822457955523171,\n  \"mean_exit_exact\": 0.8224670334241132,\n  \"tube_time_doubling_factor\": 8.0,\n  \"spatial_diffusion_doubling_factor\": 0.25,\n  \"steady_junction_count\": 10.0,\n  \"old_memory_at_12\": 0.024787521766663587,\n  \"checks\": \"exact finite Rouse reciprocal sum; absorbing diffusion vs sine series; mean first passage vs integrated spectrum; molecular scaling; stationary count does not imply permanent memory\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/microscopic_stress.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"seed\": 1989,\n  \"cut_height_average\": [\n    1.7561519681285662,\n    -0.4220209123388418,\n    3.1833256388498845\n  ],\n  \"virial_z_column\": [\n    1.7561519681285662,\n    -0.42202091233884154,\n    3.183325638849885\n  ],\n  \"volume\": 1.0,\n  \"pair_count\": 21,\n  \"ordered_pair_half_factor\": true,\n  \"relaxation_lambda\": 2.0,\n  \"vector_relaxation_time\": 4.0,\n  \"shear_rate\": 1.3,\n  \"wi\": 2.6,\n  \"startup_ode_max_error\": 1.0862226673680198e-09,\n  \"finite_transition_error\": 3.552713678800501e-15,\n  \"monte_carlo_covariance_max_error\": 0.006706731276846614,\n  \"stationary_A\": [\n    [\n      14.520000000000001,\n      2.6,\n      0.0\n    ],\n    [\n      2.6,\n      1.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"equilibrium_extra_stress\": [\n    [\n      0.0,\n      0.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      0.0\n    ]\n  ],\n  \"checks\": \"plane integration vs virial; unordered vs half ordered pairs; ODE vs analytic startup; independent exact Gaussian transition; covariance sampling; cessation factor2\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/phase_behavior.py",
+      "returncode": 0,
+      "stdout_tail": "\n    \"side\": 4,\n    \"sites\": 16,\n    \"solute_sites\": 8,\n    \"configurations\": 12870,\n    \"uniform_mean_unlike_contacts\": 17.066666666666666,\n    \"independent_site_estimate\": 16.0,\n    \"beta_J\": 0.3,\n    \"log_Z\": 4.629168207168609,\n    \"mean_unlike_contacts\": 15.203124939443438,\n    \"variance_unlike_contacts\": 5.784110778940555,\n    \"exact_F_over_kBT\": -4.629168207168609,\n    \"uniform_trial_F_bound_over_kBT\": -4.342654300590172\n  },\n  \"symmetric_chi_2p5_binodal\": [\n    0.1447941082560648,\n    0.8552058917439352\n  ],\n  \"polymer_N100_chi_0p7_binodal\": [\n    0.0015014441767805756,\n    0.3713626752959704\n  ],\n  \"critical_table\": [\n    {\n      \"N\": 1,\n      \"phi_c\": 0.5,\n      \"chi_c\": 2.0\n    },\n    {\n      \"N\": 100,\n      \"phi_c\": 0.09090909090909091,\n      \"chi_c\": 0.6050000000000001\n    },\n    {\n      \"N\": 200,\n      \"phi_c\": 0.06604088253131131,\n      \"chi_c\": 0.5732106781186549\n    },\n    {\n      \"N\": 300,\n      \"phi_c\": 0.054583639049126324,\n      \"chi_c\": 0.5594016935856292\n    },\n    {\n      \"N\": 1000,\n      \"phi_c\": 0.030653430031715508,\n      \"chi_c\": 0.5321227766016839\n    },\n    {\n      \"N\": 10000,\n      \"phi_c\": 0.009900990099009901,\n      \"chi_c\": 0.51005\n    }\n  ],\n  \"finite_chain_no_separation_example\": {\n    \"N\": 1000,\n    \"chi\": 0.52,\n    \"v_over_v0\": -0.040000000000000036,\n    \"minimum_curvature\": 0.02424555320336763\n  },\n  \"ternary_hessian_eigenvalues\": [\n    -8.6,\n    13.0\n  ],\n  \"ternary_equal_volume_perturbation_free_energy_change\": -8.599999579139705e-08\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/populations.py",
+      "returncode": 0,
+      "stdout_tail": "Exercise 6, x=0: S/kB per torsion 1.098612, q=100 chain 109.86\nExercise 6, x=1: S/kB per torsion 0.975328, q=100 chain 97.53\nExercise 6, x=2: S/kB per torsion 0.665573, q=100 chain 66.56\nSupplier B: (50000.0, 82000.0, 1.64)\nAnt-elephant teaching mixture: (1000.0, 999001.0, 999.001)\nTrans probability: 0.5761168847658291\nAll population, invariance, limiting and error checks passed.\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/random_walks.py",
+      "returncode": 0,
+      "stdout_tail": "Non-reversing square lattice: exact=198.500000\nSample mean=198.760600; estimated standard error=0.872478\nFinite sum, closed form, rod, independent and alternating limits pass.\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/rheology.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"parallel_plate\": {\n    \"radius_m\": 0.02,\n    \"gap_m\": 0.001,\n    \"angular_velocity_s\": 2.0,\n    \"torque_Nm\": 0.001507964473723101,\n    \"recovered_viscosity_Pas\": 3.0000000000000004\n  },\n  \"power_law\": {\n    \"index\": 0.6,\n    \"true_rim_stress_Pa\": 45.730505192732615,\n    \"incorrect_newtonian_rim_Pa\": 50.81167243636956\n  },\n  \"maxwell\": {\n    \"g_Pa\": 120.0,\n    \"lambda_s\": 0.7,\n    \"equilibrium_Pa\": 30.0,\n    \"solvent_Pas\": 0.2,\n    \"frequency_rads\": 2.0,\n    \"amplitude\": 0.01,\n    \"analytic_moduli_Pa\": [\n      109.45945945945945,\n      57.15675675675676\n    ],\n    \"ode_fit_moduli_Pa\": [\n      109.45945945919341,\n      57.15675675921122\n    ],\n    \"loop_energy_Jm3\": 0.017956324713775697,\n    \"analytic_loop_energy_Jm3\": 0.017956324713004578\n  },\n  \"finite_band\": {\n    \"frequency_rads\": [\n      0.1,\n      10.0\n    ],\n    \"fast_mode_moduli_Pa\": [\n      100.0,\n      1000.0\n    ],\n    \"fast_times_s\": [\n      0.0001,\n      1e-05\n    ],\n    \"same_fast_viscosity_Pas\": 0.01,\n    \"max_relative_complex_difference\": 9.043965530899444e-07\n  },\n  \"checks\": \"radial torque integral; non-Newtonian rim correction; Maxwell ODE vs fitted quadratures vs Fourier integrals; cycle work; startup element partition; finite-band ambiguity\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/rouse_modes.py",
+      "returncode": 0,
+      "stdout_tail": "variance_fraction\": 1.0\n    },\n    {\n      \"beads\": 3,\n      \"springs\": 2,\n      \"end_squared\": 6.0000000000000036,\n      \"Rg_squared\": 1.3333333333333333,\n      \"tau_one\": 1.0000000000000002,\n      \"D_cm\": 0.3333333333333333,\n      \"consistency_ratio\": 0.25000000000000006,\n      \"first_mode_variance_fraction\": 1.0\n    },\n    {\n      \"beads\": 8,\n      \"springs\": 7,\n      \"end_squared\": 21.0,\n      \"Rg_squared\": 3.9375,\n      \"tau_one\": 6.568535592272046,\n      \"D_cm\": 0.125,\n      \"consistency_ratio\": 0.20852493943720782,\n      \"first_mode_variance_fraction\": 0.9026479417531496\n    },\n    {\n      \"beads\": 33,\n      \"springs\": 32,\n      \"end_squared\": 96.00000000000001,\n      \"Rg_squared\": 16.484848484848488,\n      \"tau_one\": 110.42214009591456,\n      \"D_cm\": 0.030303030303030304,\n      \"consistency_ratio\": 0.2029818751763135,\n      \"first_mode_variance_fraction\": 0.8346374249690496\n    },\n    {\n      \"beads\": 64,\n      \"springs\": 63,\n      \"end_squared\": 189.00000000000006,\n      \"Rg_squared\": 31.99218750000001,\n      \"tau_one\": 415.0949115731897,\n      \"D_cm\": 0.015625,\n      \"consistency_ratio\": 0.20273255754490332,\n      \"first_mode_variance_fraction\": 0.8231049832801381\n    }\n  ],\n  \"continuum\": {\n    \"checked_projection_modes\": 5,\n    \"truncated_odd_sum\": 0.999995947152654,\n    \"cutoff\": 99999,\n    \"continuum_ratio\": 0.20264236728467555,\n    \"first_mode_fraction\": 0.8105694691387022,\n    \"third_to_first_at_tau_one\": 3.727362532250132e-05\n  },\n  \"endpoint_ensembles\": 3\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/rubber.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"seed\": 1989,\n  \"samples\": 600000,\n  \"gaussian_affine_energy_kBT_per_strand\": 1.0,\n  \"conditional_monte_carlo\": 0.999089343150555,\n  \"incorrect_independent_N\": 2.457250654692603,\n  \"nominal_at_lambda2\": 1.75,\n  \"true_at_lambda2\": 3.5,\n  \"integrated_work\": 1.0,\n  \"young_over_shear\": 3.0,\n  \"fjc_force_dimensionless\": 2.3,\n  \"fjc_extension_fraction\": 0.5855251934854742,\n  \"shear_pressure_G\": 1.0,\n  \"sigma_over_G\": [\n    [\n      1.44,\n      1.2,\n      0.0\n    ],\n    [\n      1.2,\n      0.0,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      0.0\n    ]\n  ],\n  \"alternative_pressure_G\": 2.44,\n  \"alternative_sigma_over_G\": [\n    [\n      0.0,\n      1.2,\n      0.0\n    ],\n    [\n      1.2,\n      -1.44,\n      0.0\n    ],\n    [\n      0.0,\n      0.0,\n      -1.44\n    ]\n  ],\n  \"strand_density_m3\": 1e+25,\n  \"temperature_K\": 300,\n  \"modulus_Pa\": 41419.47,\n  \"checks\": \"conditional Gaussian average; energy derivative; volume/area stress conversion; small strain; work integral; FJC angular partition; pressure cannot remove normal differences\"\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/semiflexible_gaussian.py",
+      "returncode": 0,
+      "stdout_tail": "WLC double integral=0.735758894; quadrature error=9.7e-08\nGaussian normalization: coordinate=1.000000000000, radial=1.000000000000\nExact binomial center: 0.07958923738717877\nGaussian local center mass: 0.07978845608028654\n300 K holding force example, pN: 1.2425841\nAll continuum, support, probability and force checks passed.\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/solvent_scaling.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"model\": \"Declared Flory interpolation, not molecular simulation\",\n  \"theta_beta_epsilon\": 0.3513978868378886,\n  \"large_n_slopes\": {\n    \"good\": 0.5990813527272215,\n    \"theta\": 0.4999999947311389,\n    \"poor\": 0.3332301395367546\n  },\n  \"good_1000_radius_nm\": 63.095734448019314,\n  \"overlap_segments_per_nm3\": 0.003981071705534974,\n  \"overlap_mass_g_per_litre\": 0.6610725096261241,\n  \"ideal_shape_sample\": {\n    \"mean_tensor\": [\n      [\n        5.599632146086113,\n        -0.017137468783325494,\n        -0.007795416477192751\n      ],\n      [\n        -0.017137468783325494,\n        5.643750632436166,\n        -0.02987113699900937\n      ],\n      [\n        -0.007795416477192751,\n        -0.02987113699900937,\n        5.641197807668339\n      ]\n    ],\n    \"mean_sorted_eigenvalues\": [\n      1.0793501297918267,\n      2.8884173462002725,\n      12.916813110198559\n    ],\n    \"mean_kappa_squared\": 0.39476933586020085,\n    \"kappa_standard_error\": 0.0013358877418825897,\n    \"ratio_of_averages\": 0.5255678103696828,\n    \"mean_rg_squared\": 16.88458058619067,\n    \"rg_standard_error\": 0.06066947913873512,\n    \"exact_finite_rg_squared\": 16.831683168316832\n  },\n  \"checks_passed\": true\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/structure_monte_carlo.py",
+      "returncode": 0,
+      "stdout_tail": "x\": [\n    [\n      0.62,\n      0.17999999999999997,\n      0.2\n    ],\n    [\n      0.3,\n      0.43333333333333335,\n      0.2666666666666667\n    ],\n    [\n      0.5000000000000001,\n      0.4,\n      0.09999999999999987\n    ]\n  ],\n  \"rejection_example_stationary_probabilities\": [\n    0.8,\n    0.2\n  ],\n  \"rejection_example_accepted_only_probabilities\": [\n    0.5,\n    0.5\n  ],\n  \"wrapped_rg_squared\": 20.282222222222227,\n  \"unwrapped_rg_squared\": 0.05999999999999992,\n  \"lj_at_2p5_sigma_unshifted\": -0.016316891136,\n  \"harmonic_runs\": [\n    {\n      \"delta\": 0.15,\n      \"acceptance\": 0.9847833333333333,\n      \"mean_x_squared\": 1.0061802910138968,\n      \"batch_standard_error\": 0.07225095503846934,\n      \"tau_integrated_estimate\": 433.7027346047931,\n      \"effective_samples_estimate\": 276.6872109057571,\n      \"samples\": 240000,\n      \"burn\": 15000\n    },\n    {\n      \"delta\": 2.0,\n      \"acceptance\": 0.8039291666666667,\n      \"mean_x_squared\": 1.005902757448529,\n      \"batch_standard_error\": 0.00976783621850959,\n      \"tau_integrated_estimate\": 5.430251013905275,\n      \"effective_samples_estimate\": 22098.425964603717,\n      \"samples\": 240000,\n      \"burn\": 15000\n    },\n    {\n      \"delta\": 15.0,\n      \"acceptance\": 0.21194166666666667,\n      \"mean_x_squared\": 0.9998120080524983,\n      \"batch_standard_error\": 0.008363733363942482,\n      \"tau_integrated_estimate\": 4.162547797091022,\n      \"effective_samples_estimate\": 28828.49779739742,\n      \"samples\": 240000,\n      \"burn\": 15000\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/thermodynamics.py",
+      "returncode": 0,
+      "stdout_tail": "{\n  \"checks_passed\": true,\n  \"units\": \"Declared dimensionless teaching model\",\n  \"coexistence_compositions\": [\n    0.2550510257216832,\n    0.7449489742783169\n  ],\n  \"spinodal_compositions\": [\n    0.3585786437626905,\n    0.6414213562373094\n  ],\n  \"common_tangent_slope\": 0.20000000000000004,\n  \"metastable_overall_phi\": 0.3,\n  \"metastable_curvature\": 0.2400000000000001,\n  \"free_density_drop_on_separation\": 0.00040000000000001146,\n  \"rich_phase_volume_fraction\": 0.09175170953613526,\n  \"velocity_verlet_max_energy_error_h_0p1\": 0.002499999925829499,\n  \"velocity_verlet_max_energy_error_h_0p05\": 0.0006249999874706758,\n  \"forward_euler_energy_after_500_steps_h_0p1\": 144.77277243257316,\n  \"fixed_shell_x2\": 0.9999999999999999,\n  \"fixed_shell_x4\": 1.5,\n  \"canonical_x2\": 1.0,\n  \"canonical_x4\": 3.0,\n  \"gradient_model_fastest_q\": 3.4641016151377544\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "path": "labs/zimm_hydrodynamics.py",
+      "returncode": 0,
+      "stdout_tail": "27179324456056,\n      \"slowest_internal_time\": 7.317015319658158,\n      \"independent_late_MSD_slope\": 0.07545714877194065,\n      \"spring_consistent_with_Gaussian_b\": 3.0\n    },\n    {\n      \"beads\": 32,\n      \"minimum_H_eigenvalue\": 0.17664202242473054,\n      \"cosine_offdiagonal_norm_fraction\": 0.06831034612355912,\n      \"D_short\": 0.03618681489095735,\n      \"D_long\": 0.03577384348157562,\n      \"fractional_long_time_correction\": 0.011412206645601275,\n      \"slowest_internal_time\": 64.88161039469121,\n      \"independent_late_MSD_slope\": 0.03577384348157449,\n      \"spring_consistent_with_Gaussian_b\": 3.0\n    },\n    {\n      \"beads\": 64,\n      \"minimum_H_eigenvalue\": 0.17658123468555698,\n      \"cosine_offdiagonal_norm_fraction\": 0.0694101205145544,\n      \"D_short\": 0.025244580125150618,\n      \"D_long\": 0.024915606558454234,\n      \"fractional_long_time_correction\": 0.013031453288804506,\n      \"slowest_internal_time\": 189.61749139112734,\n      \"independent_late_MSD_slope\": 0.024915606558462873,\n      \"spring_consistent_with_Gaussian_b\": 3.0\n    },\n    {\n      \"beads\": 128,\n      \"minimum_H_eigenvalue\": 0.1765657792371436,\n      \"cosine_offdiagonal_norm_fraction\": 0.06903705835814282,\n      \"D_short\": 0.017681973019242105,\n      \"D_long\": 0.017431707539469352,\n      \"fractional_long_time_correction\": 0.014153707818714834,\n      \"slowest_internal_time\": 549.014306480547,\n      \"independent_late_MSD_slope\": 0.01743170753947152,\n      \"spring_consistent_with_Gaussian_b\": 3.0\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "review_bound_files": 48,
+  "local_links_checked": 532,
+  "timestamp_links": 437,
+  "external_links": 491,
+  "public_files_scanned": 204,
+  "clean_rebuild_files": [
+    "index.html",
+    "source-map.html",
+    "status.json",
+    "source-manifest.json",
+    "chapters/01-populations.md",
+    "chapters/02-random-walks.md",
+    "chapters/03-semiflexible-gaussian.md",
+    "chapters/04-elasticity-size.md",
+    "chapters/05-solvent-scaling.md",
+    "chapters/06-structure-monte-carlo.md",
+    "chapters/07-thermodynamics.md",
+    "chapters/08-phase-behavior.md",
+    "chapters/09-brownian-motion.md",
+    "chapters/10-rouse.md",
+    "chapters/11-zimm.md",
+    "chapters/12-continuum.md",
+    "chapters/13-rubber-networks.md",
+    "chapters/14-microscopic-stress.md",
+    "chapters/15-entanglements.md",
+    "chapters/16-rheology.md"
+  ],
+  "scope": "Mechanical checks of the public tree. They do not establish that every scientific statement is correct."
+}

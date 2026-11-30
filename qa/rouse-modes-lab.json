@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "model_scales": {
+    "spring": 1,
+    "friction": 1,
+    "kBT": 1
+  },
+  "scope": "Exact finite Gaussian/free-draining model benchmarks, not empirical validation.",
+  "seed": 20261130,
+  "finite_chains": [
+    {
+      "beads": 2,
+      "springs": 1,
+      "end_squared": 2.9999999999999987,
+      "Rg_squared": 0.7499999999999998,
+      "tau_one": 0.4999999999999999,
+      "D_cm": 0.5,
+      "consistency_ratio": 0.33333333333333337,
+      "first_mode_variance_fraction": 1.0
+    },
+    {
+      "beads": 3,
+      "springs": 2,
+      "end_squared": 6.0000000000000036,
+      "Rg_squared": 1.3333333333333333,
+      "tau_one": 1.0000000000000002,
+      "D_cm": 0.3333333333333333,
+      "consistency_ratio": 0.25000000000000006,
+      "first_mode_variance_fraction": 1.0
+    },
+    {
+      "beads": 8,
+      "springs": 7,
+      "end_squared": 21.0,
+      "Rg_squared": 3.9375,
+      "tau_one": 6.568535592272046,
+      "D_cm": 0.125,
+      "consistency_ratio": 0.20852493943720782,
+      "first_mode_variance_fraction": 0.9026479417531496
+    },
+    {
+      "beads": 33,
+      "springs": 32,
+      "end_squared": 96.00000000000001,
+      "Rg_squared": 16.484848484848488,
+      "tau_one": 110.42214009591456,
+      "D_cm": 0.030303030303030304,
+      "consistency_ratio": 0.2029818751763135,
+      "first_mode_variance_fraction": 0.8346374249690496
+    },
+    {
+      "beads": 64,
+      "springs": 63,
+      "end_squared": 189.00000000000006,
+      "Rg_squared": 31.99218750000001,
+      "tau_one": 415.0949115731897,
+      "D_cm": 0.015625,
+      "consistency_ratio": 0.20273255754490332,
+      "first_mode_variance_fraction": 0.8231049832801381
+    }
+  ],
+  "continuum": {
+    "checked_projection_modes": 5,
+    "truncated_odd_sum": 0.999995947152654,
+    "cutoff": 99999,
+    "continuum_ratio": 0.20264236728467555,
+    "first_mode_fraction": 0.8105694691387022,
+    "third_to_first_at_tau_one": 3.727362532250132e-05
+  },
+  "independent_parameter_rescaling_ratio": 0.20298187517631353,
+  "endpoint_ensembles": [
+    {
+      "scaled_lag": 0.1,
+      "samples": 80000,
+      "one_coordinate_end_covariance_estimate": 25.546908698133635,
+      "one_coordinate_end_covariance_exact": 25.458262840325776,
+      "covariance_standard_error": 0.1445736467534416,
+      "one_coordinate_COM_MSD": 0.67396984782312,
+      "one_coordinate_COM_MSD_exact": 0.6692250914903913
+    },
+    {
+      "scaled_lag": 1.0,
+      "samples": 80000,
+      "one_coordinate_end_covariance_estimate": 9.873530046189058,
+      "one_coordinate_end_covariance_exact": 9.825852364256226,
+      "covariance_standard_error": 0.11835050563285314,
+      "one_coordinate_COM_MSD": 6.723853113861475,
+      "one_coordinate_COM_MSD_exact": 6.692250914903913
+    },
+    {
+      "scaled_lag": 3.0,
+      "samples": 80000,
+      "one_coordinate_end_covariance_estimate": 1.2145392324642716,
+      "one_coordinate_end_covariance_exact": 1.3297328172644673,
+      "covariance_standard_error": 0.11323472244442682,
+      "one_coordinate_COM_MSD": 20.04090717649985,
+      "one_coordinate_COM_MSD_exact": 20.07675274471174
+    }
+  ],
+  "sampling_rule": "Independent lag ensembles within six analytic standard errors."
+}

@@ -1,0 +1,3 @@
+chapters/08-phase-behavior.html at 1440px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 25, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/08-phase-behavior.html at 390px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 33, 'wideDisplay': 12, 'blockedOverflow': 0, 'pageOverflow': False}
+Passed 2 desktop and mobile math layout checks.

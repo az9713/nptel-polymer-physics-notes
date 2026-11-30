@@ -1,0 +1,43 @@
+{
+  "model": "Declared Flory interpolation, not molecular simulation",
+  "theta_beta_epsilon": 0.3513978868378886,
+  "large_n_slopes": {
+    "good": 0.5990813527272215,
+    "theta": 0.4999999947311389,
+    "poor": 0.3332301395367546
+  },
+  "good_1000_radius_nm": 63.095734448019314,
+  "overlap_segments_per_nm3": 0.003981071705534974,
+  "overlap_mass_g_per_litre": 0.6610725096261241,
+  "ideal_shape_sample": {
+    "mean_tensor": [
+      [
+        5.599632146086113,
+        -0.017137468783325494,
+        -0.007795416477192751
+      ],
+      [
+        -0.017137468783325494,
+        5.643750632436166,
+        -0.02987113699900937
+      ],
+      [
+        -0.007795416477192751,
+        -0.02987113699900937,
+        5.641197807668339
+      ]
+    ],
+    "mean_sorted_eigenvalues": [
+      1.0793501297918267,
+      2.8884173462002725,
+      12.916813110198559
+    ],
+    "mean_kappa_squared": 0.39476933586020085,
+    "kappa_standard_error": 0.0013358877418825897,
+    "ratio_of_averages": 0.5255678103696828,
+    "mean_rg_squared": 16.88458058619067,
+    "rg_standard_error": 0.06066947913873512,
+    "exact_finite_rg_squared": 16.831683168316832
+  },
+  "checks_passed": true
+}

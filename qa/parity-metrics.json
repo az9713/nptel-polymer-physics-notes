@@ -1,0 +1,61 @@
+{
+  "count_definition": "Paragraph words excluding TeX; diagnostic only, not a depth quota.",
+  "chapters": [
+    {
+      "chapter": "01-populations.html",
+      "paragraph_prose_words_excluding_TeX": 3485,
+      "main_headings": 10,
+      "worked_solutions": 5,
+      "figures": 1
+    },
+    {
+      "chapter": "02-random-walks.html",
+      "paragraph_prose_words_excluding_TeX": 2705,
+      "main_headings": 10,
+      "worked_solutions": 6,
+      "figures": 1
+    },
+    {
+      "chapter": "03-semiflexible-gaussian.html",
+      "paragraph_prose_words_excluding_TeX": 2874,
+      "main_headings": 11,
+      "worked_solutions": 6,
+      "figures": 2
+    },
+    {
+      "chapter": "04-elasticity-size.html",
+      "paragraph_prose_words_excluding_TeX": 2889,
+      "main_headings": 12,
+      "worked_solutions": 6,
+      "figures": 1
+    },
+    {
+      "chapter": "05-solvent-scaling.html",
+      "paragraph_prose_words_excluding_TeX": 4605,
+      "main_headings": 15,
+      "worked_solutions": 8,
+      "figures": 2
+    },
+    {
+      "chapter": "06-structure-monte-carlo.html",
+      "paragraph_prose_words_excluding_TeX": 4782,
+      "main_headings": 15,
+      "worked_solutions": 9,
+      "figures": 1
+    },
+    {
+      "chapter": "07-thermodynamics.html",
+      "paragraph_prose_words_excluding_TeX": 4403,
+      "main_headings": 13,
+      "worked_solutions": 9,
+      "figures": 2
+    },
+    {
+      "chapter": "08-phase-behavior.html",
+      "paragraph_prose_words_excluding_TeX": 4056,
+      "main_headings": 16,
+      "worked_solutions": 9,
+      "figures": 2
+    }
+  ]
+}

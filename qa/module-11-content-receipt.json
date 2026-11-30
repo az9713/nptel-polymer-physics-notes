@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "source_links": [
+    {
+      "lecture": 46,
+      "seconds": 180,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "lecture": 46,
+      "seconds": 395,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "lecture": 46,
+      "seconds": 805,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "lecture": 46,
+      "seconds": 1306,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "lecture": 47,
+      "seconds": 151,
+      "video_id": "4kRc0_62Kpg"
+    },
+    {
+      "lecture": 47,
+      "seconds": 496,
+      "video_id": "4kRc0_62Kpg"
+    },
+    {
+      "lecture": 47,
+      "seconds": 616,
+      "video_id": "4kRc0_62Kpg"
+    }
+  ],
+  "prose_words_with_math": 3181,
+  "worked_exercises": 8,
+  "computed_figures": 2,
+  "rendered_math": 168,
+  "responsive_math_cases": {
+    "desktop": {
+      "width": 1440,
+      "wide_inline": 31,
+      "wide_display": 0
+    },
+    "mobile": {
+      "width": 390,
+      "wide_inline": 37,
+      "wide_display": 6
+    },
+    "math_errors": 0,
+    "page_overflow": false,
+    "unhidden_inline_scrollbars": 0,
+    "blocked_overflow": 0
+  },
+  "visual_review": "Both computed PNG figures and mobile code viewport inspected. Captions clarify angular measure, hidden heatmap diagonal and nonexact projected bulk prefactor.",
+  "final_prose_words_after_spacing": 3230,
+  "final_combined_receipt": "root-modules-09-11-final.json"
+}

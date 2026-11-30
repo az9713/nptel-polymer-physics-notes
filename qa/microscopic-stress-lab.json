@@ -1,0 +1,58 @@
+{
+  "seed": 1989,
+  "cut_height_average": [
+    1.7561519681285662,
+    -0.4220209123388418,
+    3.1833256388498845
+  ],
+  "virial_z_column": [
+    1.7561519681285662,
+    -0.42202091233884154,
+    3.183325638849885
+  ],
+  "volume": 1.0,
+  "pair_count": 21,
+  "ordered_pair_half_factor": true,
+  "relaxation_lambda": 2.0,
+  "vector_relaxation_time": 4.0,
+  "shear_rate": 1.3,
+  "wi": 2.6,
+  "startup_ode_max_error": 1.0862226673680198e-09,
+  "finite_transition_error": 3.552713678800501e-15,
+  "monte_carlo_covariance_max_error": 0.006706731276846614,
+  "stationary_A": [
+    [
+      14.520000000000001,
+      2.6,
+      0.0
+    ],
+    [
+      2.6,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "equilibrium_extra_stress": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "checks": "plane integration vs virial; unordered vs half ordered pairs; ODE vs analytic startup; independent exact Gaussian transition; covariance sampling; cessation factor2"
+}

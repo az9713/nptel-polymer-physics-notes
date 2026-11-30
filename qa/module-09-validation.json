@@ -1,0 +1,128 @@
+{
+  "review_type": "assistant_self_review",
+  "static": [
+    {
+      "page": "09-brownian-motion.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\09-brownian-motion.html: 244 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\09-brownian-motion.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\09-brownian-motion.html: 13 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\09-brownian-motion.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\09-brownian-motion.html: 0 advisory prose flag(s)\n  (advisory \ufffd verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\09-brownian-motion.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \ufffd an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\09-brownian-motion.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "browser": [
+    {
+      "pageWidth": 1440,
+      "math": 0,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [],
+      "background": "rgb(18, 24, 28)",
+      "page": "index.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "pageWidth": 390,
+      "math": 0,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [],
+      "background": "rgb(18, 24, 28)",
+      "page": "index.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "pageWidth": 1440,
+      "math": 244,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        },
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/09-brownian-motion.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 244,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        },
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/09-brownian-motion.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    }
+  ],
+  "scope": "Mechanical checks do not establish scientific completeness."
+}

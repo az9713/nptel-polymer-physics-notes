@@ -1,0 +1,42 @@
+{
+  "rouse_reciprocal_eigenvalue_errors": [
+    1.1102230246251565e-16,
+    2.220446049250313e-16,
+    0.0,
+    2.2737367544323206e-13
+  ],
+  "fd_points": 300,
+  "interval_length": 1.0,
+  "contour_diffusivity": 0.10132118364233778,
+  "tau_d": 1.0,
+  "test_times": [
+    0.01,
+    0.05,
+    0.2,
+    1.0,
+    3.0
+  ],
+  "analytical_survival": [
+    0.9281651511499336,
+    0.8393723948178284,
+    0.67874489218983,
+    0.29820295802887153,
+    0.04035587757708103
+  ],
+  "finite_difference_survival": [
+    0.9281162262354973,
+    0.8393505209023374,
+    0.6787339566781329,
+    0.29820025739903855,
+    0.040356243917028245
+  ],
+  "max_survival_error": 4.8924914436310196e-05,
+  "mean_exit_fd": 0.8224579555217344,
+  "mean_exit_spectral": 0.822457955523171,
+  "mean_exit_exact": 0.8224670334241132,
+  "tube_time_doubling_factor": 8.0,
+  "spatial_diffusion_doubling_factor": 0.25,
+  "steady_junction_count": 10.0,
+  "old_memory_at_12": 0.024787521766663587,
+  "checks": "exact finite Rouse reciprocal sum; absorbing diffusion vs sine series; mean first passage vs integrated spectrum; molecular scaling; stationary count does not imply permanent memory"
+}

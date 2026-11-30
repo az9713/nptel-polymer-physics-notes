@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "finding": "A broad year-spacing substitution had changed three root09 PDF href occurrences. Exact paths restored from retained download provenance; visible prose/math unchanged.",
+  "verified_citation_hrefs": [
+    "https://www.zib.de/userpage/donati/stochastics2023/06/references/Kubo1966.pdf",
+    "https://www.zib.de/userpage/donati/stochastics2023/06/references/Kubo1966.pdf",
+    "https://portlandphysics.me/downloads/Einstein1905.pdf"
+  ],
+  "prior_prose_metrics": [
+    {
+      "chapter": "09-brownian-motion",
+      "words": 4494,
+      "formula_strings_preserved": true
+    },
+    {
+      "chapter": "10-rouse",
+      "words": 3892,
+      "formula_strings_preserved": true
+    },
+    {
+      "chapter": "11-zimm",
+      "words": 3230,
+      "formula_strings_preserved": true
+    }
+  ]
+}

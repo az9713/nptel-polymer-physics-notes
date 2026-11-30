@@ -1,0 +1,195 @@
+{
+  "passed": true,
+  "scope": "Analytic/quadrature and exact endpoint-ensemble checks of declared models; no experimental fit.",
+  "seed": 20261130,
+  "sampling_criterion": "Within six analytic standard errors; independent lag ensembles.",
+  "deterministic": [
+    {
+      "lag": 0.001,
+      "msd": 9.99666749983575e-07,
+      "quadrature_msd": 9.996667499833361e-07,
+      "innovation_covariance": [
+        [
+          6.661668999166914e-10,
+          9.990005830834192e-07
+        ],
+        [
+          9.990005830834192e-07,
+          0.001998001332666933
+        ]
+      ]
+    },
+    {
+      "lag": 0.02,
+      "msd": 0.00039734661351060324,
+      "quadrature_msd": 0.00039734661351060443,
+      "innovation_covariance": [
+        [
+          5.254074697999445e-06,
+          0.000392092538812605
+        ],
+        [
+          0.000392092538812605,
+          0.039210560847676795
+        ]
+      ]
+    },
+    {
+      "lag": 0.1,
+      "msd": 0.009674836071919157,
+      "quadrature_msd": 0.00967483607191915,
+      "innovation_covariance": [
+        [
+          0.0006189190658564341,
+          0.009055917006062713
+        ],
+        [
+          0.009055917006062713,
+          0.18126924692201812
+        ]
+      ]
+    },
+    {
+      "lag": 0.5,
+      "msd": 0.21306131942526674,
+      "quadrature_msd": 0.21306131942526685,
+      "innovation_covariance": [
+        [
+          0.05824319767909114,
+          0.1548181217461755
+        ],
+        [
+          0.1548181217461755,
+          0.6321205588285577
+        ]
+      ]
+    },
+    {
+      "lag": 1,
+      "msd": 0.7357588823428847,
+      "quadrature_msd": 0.7357588823428847,
+      "innovation_covariance": [
+        [
+          0.33618248144915663,
+          0.39957640089372803
+        ],
+        [
+          0.39957640089372803,
+          0.8646647167633873
+        ]
+      ]
+    },
+    {
+      "lag": 10,
+      "msd": 18.000090799859525,
+      "quadrature_msd": 18.000090799859528,
+      "innovation_covariance": [
+        [
+          17.000181597657896,
+          0.9999092022016286
+        ],
+        [
+          0.9999092022016286,
+          0.9999999979388464
+        ]
+      ]
+    },
+    {
+      "lag": 50,
+      "msd": 98.0,
+      "quadrature_msd": 98.00000000000001,
+      "innovation_covariance": [
+        [
+          97.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "endpoint_ensembles": [
+    {
+      "lag_over_tau": 0.02,
+      "samples": 120000,
+      "estimated_msd": 0.00039636179668515954,
+      "exact_msd": 0.00039734661351060324,
+      "msd_standard_error": 1.622160756873091e-06,
+      "estimated_velocity_covariance": 0.977426256551637,
+      "exact_velocity_covariance": 0.9801986733067553
+    },
+    {
+      "lag_over_tau": 0.1,
+      "samples": 120000,
+      "estimated_msd": 0.009651029576406504,
+      "exact_msd": 0.009674836071919157,
+      "msd_standard_error": 3.9497352868791124e-05,
+      "estimated_velocity_covariance": 0.9026233291223329,
+      "exact_velocity_covariance": 0.9048374180359595
+    },
+    {
+      "lag_over_tau": 0.5,
+      "samples": 120000,
+      "estimated_msd": 0.21383488435425443,
+      "exact_msd": 0.21306131942526674,
+      "msd_standard_error": 0.000869819194193402,
+      "estimated_velocity_covariance": 0.6127085782913311,
+      "exact_velocity_covariance": 0.6065306597126334
+    },
+    {
+      "lag_over_tau": 1,
+      "samples": 120000,
+      "estimated_msd": 0.7375461736013019,
+      "exact_msd": 0.7357588823428847,
+      "msd_standard_error": 0.0030037230591008525,
+      "estimated_velocity_covariance": 0.36618759576087084,
+      "exact_velocity_covariance": 0.36787944117144233
+    },
+    {
+      "lag_over_tau": 2,
+      "samples": 120000,
+      "estimated_msd": 2.2798471465762846,
+      "exact_msd": 2.2706705664732256,
+      "msd_standard_error": 0.009269973769693058,
+      "estimated_velocity_covariance": 0.14241654046053645,
+      "exact_velocity_covariance": 0.1353352832366127
+    },
+    {
+      "lag_over_tau": 10,
+      "samples": 120000,
+      "estimated_msd": 17.936102195949058,
+      "exact_msd": 18.000090799859525,
+      "msd_standard_error": 0.0734850629723696,
+      "estimated_velocity_covariance": -0.0016049019800917857,
+      "exact_velocity_covariance": 4.5399929762484854e-05
+    },
+    {
+      "lag_over_tau": 50,
+      "samples": 120000,
+      "estimated_msd": 97.67214086069468,
+      "exact_msd": 98.0,
+      "msd_standard_error": 0.4000833246545858,
+      "estimated_velocity_covariance": -0.0015146626621235356,
+      "exact_velocity_covariance": 1.9287498479639178e-22
+    }
+  ],
+  "oscillator_cross_parity": "verified by independent matrix exponential",
+  "stationary_rotating_current_over_density": [
+    0.4,
+    1.0
+  ],
+  "euler_to_exact_trap_variance_ratio": 1.3333333333333333,
+  "physical_example": {
+    "mass_kg": 5.235987755982988e-16,
+    "friction_kg_per_s": 9.424777960769378e-09,
+    "tau_s": 5.555555555555556e-08,
+    "D_um2_per_s": 0.43947422604976444,
+    "thermal_speed_m_per_s": 0.002812567522548705,
+    "one_second_rms_um": 0.9375224814739428,
+    "trap_tau_s_at_1e-6_N_per_m": 0.00942477796076938,
+    "trap_position_rms_nm": 64.35795988065502,
+    "naive_D_with_localization_um2_per_s": 0.5294742260497645
+  }
+}

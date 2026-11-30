@@ -1,0 +1,25 @@
+{
+  "checks_passed": true,
+  "units": "Declared dimensionless teaching model",
+  "coexistence_compositions": [
+    0.2550510257216832,
+    0.7449489742783169
+  ],
+  "spinodal_compositions": [
+    0.3585786437626905,
+    0.6414213562373094
+  ],
+  "common_tangent_slope": 0.20000000000000004,
+  "metastable_overall_phi": 0.3,
+  "metastable_curvature": 0.2400000000000001,
+  "free_density_drop_on_separation": 0.00040000000000001146,
+  "rich_phase_volume_fraction": 0.09175170953613526,
+  "velocity_verlet_max_energy_error_h_0p1": 0.002499999925829499,
+  "velocity_verlet_max_energy_error_h_0p05": 0.0006249999874706758,
+  "forward_euler_energy_after_500_steps_h_0p1": 144.77277243257316,
+  "fixed_shell_x2": 0.9999999999999999,
+  "fixed_shell_x4": 1.5,
+  "canonical_x2": 1.0,
+  "canonical_x4": 3.0,
+  "gradient_model_fastest_q": 3.4641016151377544
+}

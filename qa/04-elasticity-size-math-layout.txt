@@ -1,0 +1,3 @@
+chapters/04-elasticity-size.html at 1440px: {'rendered': 189, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 6, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/04-elasticity-size.html at 390px: {'rendered': 189, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 18, 'wideDisplay': 4, 'blockedOverflow': 0, 'pageOverflow': False}
+Passed 2 desktop and mobile math layout checks.

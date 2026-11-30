@@ -1,0 +1,2 @@
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]},svg:{fontCache:'global'}};
+async function copyCode(button){const text=button.parentElement.querySelector('code').textContent;try{await navigator.clipboard.writeText(text)}catch(e){const area=document.createElement('textarea');area.value=text;document.body.appendChild(area);area.select();document.execCommand('copy');area.remove()}button.textContent='Copied!';button.classList.add('copied');setTimeout(()=>{button.textContent='Copy';button.classList.remove('copied')},1500)}

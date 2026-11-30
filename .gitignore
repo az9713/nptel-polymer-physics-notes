@@ -1,0 +1,19 @@
+# Private working records and acquisition material: never published.
+HANDOFF.md
+README.txt
+video-cleanup-receipt.json
+sources/captions/
+sources/normalized/
+sources/research/
+sources/official-course.html
+sources/official-lesson-map.json
+sources/playlist.json
+sources/playlist-fetch.log
+sources/acquisition-manifest.json
+# QA screenshots are evidence images only; the JSON/TXT/MD records are kept.
+qa/*.png
+validation/screenshots/
+__pycache__/
+*.pyc
+*.log
+.venv/

@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "source_links": [
+    {
+      "lecture": 41,
+      "seconds": 88,
+      "video_id": "TE2xajN1DiA"
+    },
+    {
+      "lecture": 41,
+      "seconds": 640,
+      "video_id": "TE2xajN1DiA"
+    },
+    {
+      "lecture": 42,
+      "seconds": 265,
+      "video_id": "xEJIbC2u9cM"
+    },
+    {
+      "lecture": 43,
+      "seconds": 320,
+      "video_id": "7hCvyGuigDg"
+    },
+    {
+      "lecture": 44,
+      "seconds": 24,
+      "video_id": "aE6J3Q0jRYA"
+    },
+    {
+      "lecture": 44,
+      "seconds": 1078,
+      "video_id": "aE6J3Q0jRYA"
+    },
+    {
+      "lecture": 45,
+      "seconds": 369,
+      "video_id": "of3y4OlrFIU"
+    },
+    {
+      "lecture": 45,
+      "seconds": 732,
+      "video_id": "of3y4OlrFIU"
+    },
+    {
+      "lecture": 45,
+      "seconds": 1021,
+      "video_id": "of3y4OlrFIU"
+    }
+  ],
+  "prose_words_with_math": 3875,
+  "worked_exercises": 9,
+  "computed_figures": 2,
+  "rendered_math": 193,
+  "responsive_math_cases": {
+    "desktop": {
+      "width": 1440,
+      "wide_inline": 13,
+      "wide_display": 0
+    },
+    "mobile": {
+      "width": 390,
+      "wide_inline": 20,
+      "wide_display": 5
+    },
+    "math_errors": 0,
+    "page_overflow": false,
+    "unhidden_inline_scrollbars": 0,
+    "blocked_overflow": 0
+  },
+  "visual_review": "Both computed PNG figures and the 390px code/figure viewport inspected; detailed static/offline receipt module-10-validation.json. Clipboard check now awaits asynchronous completion and fails on false feedback.",
+  "final_prose_words_after_spacing": 3892,
+  "final_combined_receipt": "root-modules-09-11-final.json"
+}

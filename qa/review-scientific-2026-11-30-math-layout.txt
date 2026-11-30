@@ -1,0 +1,23 @@
+﻿chapters/01-populations.html at 1440px: {'rendered': 140, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 3, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/04-elasticity-size.html at 1440px: {'rendered': 195, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 6, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/05-solvent-scaling.html at 1440px: {'rendered': 307, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 34, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/06-structure-monte-carlo.html at 1440px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 11, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/08-phase-behavior.html at 1440px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 25, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/10-rouse.html at 1440px: {'rendered': 193, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 13, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/12-continuum.html at 1440px: {'rendered': 168, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 5, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/13-rubber-networks.html at 1440px: {'rendered': 145, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 3, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/14-microscopic-stress.html at 1440px: {'rendered': 118, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 6, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/15-entanglements.html at 1440px: {'rendered': 134, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 5, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/16-rheology.html at 1440px: {'rendered': 193, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 9, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/01-populations.html at 390px: {'rendered': 140, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 8, 'wideDisplay': 0, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/04-elasticity-size.html at 390px: {'rendered': 195, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 18, 'wideDisplay': 4, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/05-solvent-scaling.html at 390px: {'rendered': 307, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 50, 'wideDisplay': 4, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/06-structure-monte-carlo.html at 390px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 20, 'wideDisplay': 6, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/08-phase-behavior.html at 390px: {'rendered': 270, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 33, 'wideDisplay': 12, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/10-rouse.html at 390px: {'rendered': 193, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 20, 'wideDisplay': 5, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/12-continuum.html at 390px: {'rendered': 168, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 7, 'wideDisplay': 3, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/13-rubber-networks.html at 390px: {'rendered': 145, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 6, 'wideDisplay': 3, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/14-microscopic-stress.html at 390px: {'rendered': 118, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 7, 'wideDisplay': 6, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/15-entanglements.html at 390px: {'rendered': 134, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 7, 'wideDisplay': 5, 'blockedOverflow': 0, 'pageOverflow': False}
+chapters/16-rheology.html at 390px: {'rendered': 193, 'mathErrors': 0, 'unhiddenInlineScrollers': 0, 'wideInline': 13, 'wideDisplay': 6, 'blockedOverflow': 0, 'pageOverflow': False}
+Passed 22 desktop and mobile math layout checks.

@@ -1,0 +1,124 @@
+{
+  "passed": true,
+  "scope": "Declared constant preaveraged Gaussian model; no full fluctuating-hydrodynamic or empirical validation.",
+  "model_scales": {
+    "eta": 1,
+    "b": 1,
+    "kBT": 1,
+    "bead_radius": 0.2,
+    "spring": 3
+  },
+  "kernels": {
+    "oseen_divergence_norm": 1.1416611438810044e-12,
+    "stokes_force_balance_residual": 5.006903239826632e-08,
+    "isotropic_matrix_average": [
+      [
+        1.3333333333333348,
+        1.8366056576637384e-18,
+        -6.039344913923161e-19
+      ],
+      [
+        1.8366056576637384e-18,
+        1.3333333333333353,
+        2.5613217533785974e-18
+      ],
+      [
+        -6.039344913923161e-19,
+        2.5613217533785974e-18,
+        1.3333333333333117
+      ]
+    ],
+    "radial_preaverages": [
+      {
+        "contour_separation": 1.0,
+        "inverse_r_mean": 0.987126141346677,
+        "analytic_inverse_r_mean": 0.9871261413466729
+      },
+      {
+        "contour_separation": 4.0,
+        "inverse_r_mean": 0.49356307067333643,
+        "analytic_inverse_r_mean": 0.49356307067333643
+      },
+      {
+        "contour_separation": 16.0,
+        "inverse_r_mean": 0.24678153533666816,
+        "analytic_inverse_r_mean": 0.24678153533666822
+      }
+    ],
+    "invalid_overlap_minimum_mobility_eigenvalue": -0.02652582384864923
+  },
+  "finite_chains": [
+    {
+      "beads": 2,
+      "minimum_H_eigenvalue": 0.19194210288956798,
+      "cosine_offdiagonal_norm_fraction": 8.765872199537978e-17,
+      "D_short": 0.16928718704170823,
+      "D_long": 0.16928718704170825,
+      "fractional_long_time_correction": -2.220446049250313e-16,
+      "slowest_internal_time": 0.8683173944517883,
+      "independent_late_MSD_slope": 0.16928718704168277,
+      "spring_consistent_with_Gaussian_b": 3.0
+    },
+    {
+      "beads": 8,
+      "minimum_H_eigenvalue": 0.17776346254449804,
+      "cosine_offdiagonal_norm_fraction": 0.05595403088361122,
+      "D_short": 0.07592233855498014,
+      "D_long": 0.07545714877192171,
+      "fractional_long_time_correction": 0.006127179324456056,
+      "slowest_internal_time": 7.317015319658158,
+      "independent_late_MSD_slope": 0.07545714877194065,
+      "spring_consistent_with_Gaussian_b": 3.0
+    },
+    {
+      "beads": 32,
+      "minimum_H_eigenvalue": 0.17664202242473054,
+      "cosine_offdiagonal_norm_fraction": 0.06831034612355912,
+      "D_short": 0.03618681489095735,
+      "D_long": 0.03577384348157562,
+      "fractional_long_time_correction": 0.011412206645601275,
+      "slowest_internal_time": 64.88161039469121,
+      "independent_late_MSD_slope": 0.03577384348157449,
+      "spring_consistent_with_Gaussian_b": 3.0
+    },
+    {
+      "beads": 64,
+      "minimum_H_eigenvalue": 0.17658123468555698,
+      "cosine_offdiagonal_norm_fraction": 0.0694101205145544,
+      "D_short": 0.025244580125150618,
+      "D_long": 0.024915606558454234,
+      "fractional_long_time_correction": 0.013031453288804506,
+      "slowest_internal_time": 189.61749139112734,
+      "independent_late_MSD_slope": 0.024915606558462873,
+      "spring_consistent_with_Gaussian_b": 3.0
+    },
+    {
+      "beads": 128,
+      "minimum_H_eigenvalue": 0.1765657792371436,
+      "cosine_offdiagonal_norm_fraction": 0.06903705835814282,
+      "D_short": 0.017681973019242105,
+      "D_long": 0.017431707539469352,
+      "fractional_long_time_correction": 0.014153707818714834,
+      "slowest_internal_time": 549.014306480547,
+      "independent_late_MSD_slope": 0.01743170753947152,
+      "spring_consistent_with_Gaussian_b": 3.0
+    }
+  ],
+  "bulk_integrals": [
+    {
+      "contour_length": 4.0,
+      "double_integral": 1.5640775594010508,
+      "projected_D": 0.09775484746256567
+    },
+    {
+      "contour_length": 16.0,
+      "double_integral": 12.512620475208406,
+      "projected_D": 0.048877423731282836
+    },
+    {
+      "contour_length": 64.0,
+      "double_integral": 100.10096380166725,
+      "projected_D": 0.024438711865641418
+    }
+  ]
+}

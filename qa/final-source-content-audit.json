@@ -1,0 +1,1116 @@
+{
+  "passed": true,
+  "scope": "All16 chapter YouTube IDs, label matches and duration bounds;60 selected raw caption hashes; counts only do not prove completeness",
+  "source_links": [
+    {
+      "page": "01-populations.html",
+      "lecture": 1,
+      "seconds": 170,
+      "video_id": "kLuD_Aw6a3c"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 1,
+      "seconds": 344,
+      "video_id": "kLuD_Aw6a3c"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 1,
+      "seconds": 1439,
+      "video_id": "kLuD_Aw6a3c"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 2,
+      "seconds": 58,
+      "video_id": "Thrd7cE4Ds0"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 2,
+      "seconds": 773,
+      "video_id": "Thrd7cE4Ds0"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 2,
+      "seconds": 1214,
+      "video_id": "Thrd7cE4Ds0"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 3,
+      "seconds": 54,
+      "video_id": "A6-_bz6d170"
+    },
+    {
+      "page": "01-populations.html",
+      "lecture": 3,
+      "seconds": 684,
+      "video_id": "A6-_bz6d170"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 4,
+      "seconds": 107,
+      "video_id": "Usz8zP2I0R4"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 4,
+      "seconds": 566,
+      "video_id": "Usz8zP2I0R4"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 4,
+      "seconds": 1342,
+      "video_id": "Usz8zP2I0R4"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 5,
+      "seconds": 157,
+      "video_id": "rwej2Ci3LR8"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 5,
+      "seconds": 623,
+      "video_id": "rwej2Ci3LR8"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 6,
+      "seconds": 405,
+      "video_id": "lAC7yMBixWQ"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 6,
+      "seconds": 870,
+      "video_id": "lAC7yMBixWQ"
+    },
+    {
+      "page": "02-random-walks.html",
+      "lecture": 6,
+      "seconds": 1432,
+      "video_id": "lAC7yMBixWQ"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 7,
+      "seconds": 194,
+      "video_id": "vtWsR4ZGe0A"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 7,
+      "seconds": 613,
+      "video_id": "vtWsR4ZGe0A"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 7,
+      "seconds": 1498,
+      "video_id": "vtWsR4ZGe0A"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 8,
+      "seconds": 153,
+      "video_id": "s3BuBn8WVjg"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 9,
+      "seconds": 78,
+      "video_id": "BncMsmH7qBU"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 9,
+      "seconds": 749,
+      "video_id": "BncMsmH7qBU"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 10,
+      "seconds": 86,
+      "video_id": "gANcXRitqzU"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 10,
+      "seconds": 1038,
+      "video_id": "gANcXRitqzU"
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "lecture": 10,
+      "seconds": 1504,
+      "video_id": "gANcXRitqzU"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 11,
+      "seconds": 66,
+      "video_id": "LcZGx_OMWWA"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 11,
+      "seconds": 292,
+      "video_id": "LcZGx_OMWWA"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 11,
+      "seconds": 675,
+      "video_id": "LcZGx_OMWWA"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 11,
+      "seconds": 1064,
+      "video_id": "LcZGx_OMWWA"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 12,
+      "seconds": 24,
+      "video_id": "VwVhNvkJKz4"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 13,
+      "seconds": 43,
+      "video_id": "ux9v4mHEVsQ"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 13,
+      "seconds": 1376,
+      "video_id": "ux9v4mHEVsQ"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "lecture": 14,
+      "seconds": 256,
+      "video_id": "dHJ-pRLIL4M"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 15,
+      "seconds": 24,
+      "video_id": "VVGuNJYKsIw"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 16,
+      "seconds": 151,
+      "video_id": "Q3d4l5cHnSs"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 17,
+      "seconds": 665,
+      "video_id": "pV6pBwrLGcY"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 17,
+      "seconds": 787,
+      "video_id": "pV6pBwrLGcY"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 15,
+      "seconds": 24,
+      "video_id": "VVGuNJYKsIw"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 18,
+      "seconds": 24,
+      "video_id": "L4K43KD4b_E"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 19,
+      "seconds": 164,
+      "video_id": "38ADWECqhF8"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 19,
+      "seconds": 931,
+      "video_id": "38ADWECqhF8"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 20,
+      "seconds": 24,
+      "video_id": "RVUGHaQCoJg"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 20,
+      "seconds": 1283,
+      "video_id": "RVUGHaQCoJg"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 20,
+      "seconds": 340,
+      "video_id": "RVUGHaQCoJg"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 15,
+      "seconds": 0,
+      "video_id": "VVGuNJYKsIw"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 16,
+      "seconds": 0,
+      "video_id": "Q3d4l5cHnSs"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 17,
+      "seconds": 0,
+      "video_id": "pV6pBwrLGcY"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 18,
+      "seconds": 0,
+      "video_id": "L4K43KD4b_E"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 19,
+      "seconds": 0,
+      "video_id": "38ADWECqhF8"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "lecture": 20,
+      "seconds": 0,
+      "video_id": "RVUGHaQCoJg"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 21,
+      "seconds": 94,
+      "video_id": "P6tcPhXKVHI"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 22,
+      "seconds": 76,
+      "video_id": "zfbdzTmn_50"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 22,
+      "seconds": 874,
+      "video_id": "zfbdzTmn_50"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 23,
+      "seconds": 771,
+      "video_id": "GhR9xBZZF6g"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 23,
+      "seconds": 799,
+      "video_id": "GhR9xBZZF6g"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 22,
+      "seconds": 1790,
+      "video_id": "zfbdzTmn_50"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 23,
+      "seconds": 1520,
+      "video_id": "GhR9xBZZF6g"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 24,
+      "seconds": 264,
+      "video_id": "OX0GsRrvvvM"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 25,
+      "seconds": 220,
+      "video_id": "NTGaQwB7_KA"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 25,
+      "seconds": 692,
+      "video_id": "NTGaQwB7_KA"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 25,
+      "seconds": 1256,
+      "video_id": "NTGaQwB7_KA"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 21,
+      "seconds": 0,
+      "video_id": "P6tcPhXKVHI"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 22,
+      "seconds": 0,
+      "video_id": "zfbdzTmn_50"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 23,
+      "seconds": 0,
+      "video_id": "GhR9xBZZF6g"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 24,
+      "seconds": 0,
+      "video_id": "OX0GsRrvvvM"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "lecture": 25,
+      "seconds": 0,
+      "video_id": "NTGaQwB7_KA"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 26,
+      "seconds": 72,
+      "video_id": "-0WqP9pyP64"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 26,
+      "seconds": 473,
+      "video_id": "-0WqP9pyP64"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 26,
+      "seconds": 730,
+      "video_id": "-0WqP9pyP64"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 27,
+      "seconds": 127,
+      "video_id": "8m1orfrmAbM"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 28,
+      "seconds": 63,
+      "video_id": "q9MrneyLeeE"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 28,
+      "seconds": 1066,
+      "video_id": "q9MrneyLeeE"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 29,
+      "seconds": 117,
+      "video_id": "sacZZ44Vzic"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 30,
+      "seconds": 78,
+      "video_id": "jI3Bn43FBr8"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 29,
+      "seconds": 980,
+      "video_id": "sacZZ44Vzic"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 26,
+      "seconds": 0,
+      "video_id": "-0WqP9pyP64"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 27,
+      "seconds": 0,
+      "video_id": "8m1orfrmAbM"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 28,
+      "seconds": 0,
+      "video_id": "q9MrneyLeeE"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 29,
+      "seconds": 0,
+      "video_id": "sacZZ44Vzic"
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "lecture": 30,
+      "seconds": 0,
+      "video_id": "jI3Bn43FBr8"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 31,
+      "seconds": 24,
+      "video_id": "KPmwOVaE1EI"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 31,
+      "seconds": 728,
+      "video_id": "KPmwOVaE1EI"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 32,
+      "seconds": 68,
+      "video_id": "YA7zF6F_UV4"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 32,
+      "seconds": 1129,
+      "video_id": "YA7zF6F_UV4"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 33,
+      "seconds": 1062,
+      "video_id": "jDE1UD5jw3Q"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 34,
+      "seconds": 1024,
+      "video_id": "A0DRBZZMaGY"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 35,
+      "seconds": 25,
+      "video_id": "mq_NStOdN4A"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 35,
+      "seconds": 958,
+      "video_id": "mq_NStOdN4A"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 35,
+      "seconds": 1020,
+      "video_id": "mq_NStOdN4A"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 35,
+      "seconds": 1171,
+      "video_id": "mq_NStOdN4A"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 31,
+      "seconds": 230,
+      "video_id": "KPmwOVaE1EI"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 31,
+      "seconds": 763,
+      "video_id": "KPmwOVaE1EI"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 31,
+      "seconds": 0,
+      "video_id": "KPmwOVaE1EI"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 32,
+      "seconds": 0,
+      "video_id": "YA7zF6F_UV4"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 33,
+      "seconds": 0,
+      "video_id": "jDE1UD5jw3Q"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 34,
+      "seconds": 0,
+      "video_id": "A0DRBZZMaGY"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "lecture": 35,
+      "seconds": 0,
+      "video_id": "mq_NStOdN4A"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 36,
+      "seconds": 365,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 36,
+      "seconds": 1248,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 37,
+      "seconds": 24,
+      "video_id": "ncaFLLDcsEA"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 37,
+      "seconds": 694,
+      "video_id": "ncaFLLDcsEA"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 38,
+      "seconds": 24,
+      "video_id": "Bp-nYv6GwiE"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 38,
+      "seconds": 321,
+      "video_id": "Bp-nYv6GwiE"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 39,
+      "seconds": 307,
+      "video_id": "uKuBs0ZgXik"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 39,
+      "seconds": 1160,
+      "video_id": "uKuBs0ZgXik"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 40,
+      "seconds": 117,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 36,
+      "seconds": 511,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 40,
+      "seconds": 530,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 40,
+      "seconds": 1070,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "lecture": 40,
+      "seconds": 712,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 41,
+      "seconds": 88,
+      "video_id": "TE2xajN1DiA"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 41,
+      "seconds": 640,
+      "video_id": "TE2xajN1DiA"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 42,
+      "seconds": 265,
+      "video_id": "xEJIbC2u9cM"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 43,
+      "seconds": 320,
+      "video_id": "7hCvyGuigDg"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 44,
+      "seconds": 24,
+      "video_id": "aE6J3Q0jRYA"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 44,
+      "seconds": 1078,
+      "video_id": "aE6J3Q0jRYA"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 45,
+      "seconds": 369,
+      "video_id": "of3y4OlrFIU"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 45,
+      "seconds": 732,
+      "video_id": "of3y4OlrFIU"
+    },
+    {
+      "page": "10-rouse.html",
+      "lecture": 45,
+      "seconds": 1021,
+      "video_id": "of3y4OlrFIU"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 46,
+      "seconds": 180,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 46,
+      "seconds": 395,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 46,
+      "seconds": 805,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 46,
+      "seconds": 1306,
+      "video_id": "evG8pIMcfpU"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 47,
+      "seconds": 151,
+      "video_id": "4kRc0_62Kpg"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 47,
+      "seconds": 496,
+      "video_id": "4kRc0_62Kpg"
+    },
+    {
+      "page": "11-zimm.html",
+      "lecture": 47,
+      "seconds": 616,
+      "video_id": "4kRc0_62Kpg"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 48,
+      "seconds": 323,
+      "video_id": "vXxS1N_a0qo"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 48,
+      "seconds": 1024,
+      "video_id": "vXxS1N_a0qo"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 117,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 581,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 1177,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 1545,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 1863,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 48,
+      "seconds": 0,
+      "video_id": "vXxS1N_a0qo"
+    },
+    {
+      "page": "12-continuum.html",
+      "lecture": 49,
+      "seconds": 0,
+      "video_id": "wjIv3eN4jkI"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 50,
+      "seconds": 78,
+      "video_id": "WbnwMNifd2s"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 50,
+      "seconds": 359,
+      "video_id": "WbnwMNifd2s"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 50,
+      "seconds": 1167,
+      "video_id": "WbnwMNifd2s"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 51,
+      "seconds": 476,
+      "video_id": "CLr1OtAC7wo"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 51,
+      "seconds": 1184,
+      "video_id": "CLr1OtAC7wo"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 51,
+      "seconds": 1514,
+      "video_id": "CLr1OtAC7wo"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 50,
+      "seconds": 0,
+      "video_id": "WbnwMNifd2s"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "lecture": 51,
+      "seconds": 0,
+      "video_id": "CLr1OtAC7wo"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 52,
+      "seconds": 101,
+      "video_id": "8H8l9m6LhNo"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 52,
+      "seconds": 1067,
+      "video_id": "8H8l9m6LhNo"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 53,
+      "seconds": 267,
+      "video_id": "mS4kzehvCus"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 53,
+      "seconds": 494,
+      "video_id": "mS4kzehvCus"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 53,
+      "seconds": 1202,
+      "video_id": "mS4kzehvCus"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 53,
+      "seconds": 868,
+      "video_id": "mS4kzehvCus"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 52,
+      "seconds": 0,
+      "video_id": "8H8l9m6LhNo"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "lecture": 53,
+      "seconds": 0,
+      "video_id": "mS4kzehvCus"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 54,
+      "seconds": 133,
+      "video_id": "7lckKO6QG9A"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 54,
+      "seconds": 481,
+      "video_id": "7lckKO6QG9A"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 54,
+      "seconds": 1159,
+      "video_id": "7lckKO6QG9A"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 55,
+      "seconds": 529,
+      "video_id": "8g-85sgmncY"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 55,
+      "seconds": 662,
+      "video_id": "8g-85sgmncY"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 55,
+      "seconds": 1284,
+      "video_id": "8g-85sgmncY"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 54,
+      "seconds": 0,
+      "video_id": "7lckKO6QG9A"
+    },
+    {
+      "page": "15-entanglements.html",
+      "lecture": 55,
+      "seconds": 0,
+      "video_id": "8g-85sgmncY"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 56,
+      "seconds": 254,
+      "video_id": "sz4nYm4DjWk"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 57,
+      "seconds": 78,
+      "video_id": "fTupDZyHDfk"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 57,
+      "seconds": 708,
+      "video_id": "fTupDZyHDfk"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 58,
+      "seconds": 70,
+      "video_id": "hQTp9k59KjA"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 58,
+      "seconds": 1055,
+      "video_id": "hQTp9k59KjA"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 59,
+      "seconds": 65,
+      "video_id": "yyXTCDRW4pE"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 59,
+      "seconds": 632,
+      "video_id": "yyXTCDRW4pE"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 58,
+      "seconds": 1622,
+      "video_id": "hQTp9k59KjA"
+    },
+    {
+      "page": "16-rheology.html",
+      "lecture": 60,
+      "seconds": 1044,
+      "video_id": "iL4wpdxq1jg"
+    }
+  ],
+  "source_hashes_checked": 60,
+  "modules": [
+    {
+      "page": "01-populations.html",
+      "exercises": 0,
+      "solutions": 5,
+      "figures": 1
+    },
+    {
+      "page": "02-random-walks.html",
+      "exercises": 0,
+      "solutions": 6,
+      "figures": 1
+    },
+    {
+      "page": "03-semiflexible-gaussian.html",
+      "exercises": 0,
+      "solutions": 6,
+      "figures": 2
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "exercises": 0,
+      "solutions": 6,
+      "figures": 1
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "exercises": 8,
+      "solutions": 8,
+      "figures": 2
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 1
+    },
+    {
+      "page": "07-thermodynamics.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 2
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 2
+    },
+    {
+      "page": "09-brownian-motion.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 2
+    },
+    {
+      "page": "10-rouse.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 2
+    },
+    {
+      "page": "11-zimm.html",
+      "exercises": 8,
+      "solutions": 8,
+      "figures": 2
+    },
+    {
+      "page": "12-continuum.html",
+      "exercises": 7,
+      "solutions": 7,
+      "figures": 1
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "exercises": 7,
+      "solutions": 7,
+      "figures": 1
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "exercises": 7,
+      "solutions": 7,
+      "figures": 1
+    },
+    {
+      "page": "15-entanglements.html",
+      "exercises": 8,
+      "solutions": 8,
+      "figures": 1
+    },
+    {
+      "page": "16-rheology.html",
+      "exercises": 9,
+      "solutions": 9,
+      "figures": 1
+    }
+  ],
+  "total_figures": 23,
+  "total_exercise_class_blocks": 99,
+  "total_worked_solutions": 122
+}

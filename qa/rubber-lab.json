@@ -1,0 +1,53 @@
+{
+  "seed": 1989,
+  "samples": 600000,
+  "gaussian_affine_energy_kBT_per_strand": 1.0,
+  "conditional_monte_carlo": 0.999089343150555,
+  "incorrect_independent_N": 2.457250654692603,
+  "nominal_at_lambda2": 1.75,
+  "true_at_lambda2": 3.5,
+  "integrated_work": 1.0,
+  "young_over_shear": 3.0,
+  "fjc_force_dimensionless": 2.3,
+  "fjc_extension_fraction": 0.5855251934854742,
+  "shear_pressure_G": 1.0,
+  "sigma_over_G": [
+    [
+      1.44,
+      1.2,
+      0.0
+    ],
+    [
+      1.2,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "alternative_pressure_G": 2.44,
+  "alternative_sigma_over_G": [
+    [
+      0.0,
+      1.2,
+      0.0
+    ],
+    [
+      1.2,
+      -1.44,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.44
+    ]
+  ],
+  "strand_density_m3": 1e+25,
+  "temperature_K": 300,
+  "modulus_Pa": 41419.47,
+  "checks": "conditional Gaussian average; energy derivative; volume/area stress conversion; small strain; work integral; FJC angular partition; pressure cannot remove normal differences"
+}

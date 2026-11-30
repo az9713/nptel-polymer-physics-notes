@@ -1,0 +1,26 @@
+[
+  {
+    "chapter": "01-populations",
+    "words": 3898,
+    "h2": 10,
+    "exercises": 0,
+    "images": 1,
+    "display_equations": 4
+  },
+  {
+    "chapter": "08-phase-behavior",
+    "words": 4696,
+    "h2": 16,
+    "exercises": 9,
+    "images": 2,
+    "display_equations": 13
+  },
+  {
+    "chapter": "09-brownian-motion",
+    "words": 4471,
+    "h2": 15,
+    "exercises": 9,
+    "images": 2,
+    "display_equations": 14
+  }
+]

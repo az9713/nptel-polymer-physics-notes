@@ -1,0 +1,84 @@
+{
+  "checks_passed": true,
+  "rotation_angle_degrees": 60,
+  "rigid_rotation_green_strain_norm": 1.0517625158662839e-17,
+  "rigid_rotation_linearized_strain_norm": 0.7071067811865474,
+  "test_F": [
+    [
+      1.2,
+      0.3,
+      0.1
+    ],
+    [
+      0.0,
+      0.9,
+      0.2
+    ],
+    [
+      0.0,
+      0.0,
+      1.05
+    ]
+  ],
+  "J": 1.1340000000000001,
+  "max_energy_gradient_error": 2.506845217520315e-10,
+  "reference_virtual_power": 0.15666268079583406,
+  "current_virtual_power": 0.15666268079583406,
+  "sequential_shear_F": [
+    [
+      1.0,
+      0.8,
+      0.0
+    ],
+    [
+      0.6,
+      1.48,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "reversed_shear_F": [
+    [
+      1.48,
+      0.8,
+      0.0
+    ],
+    [
+      0.6,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "closed_surface_net_force": [
+    0.0,
+    -5.551115123125783e-17,
+    0.0
+  ],
+  "nonzero_stress_norm": 4.009987531152684,
+  "incompressible_simple_shear_stress": [
+    [
+      2.88,
+      2.4,
+      0.0
+    ],
+    [
+      2.4,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ]
+}

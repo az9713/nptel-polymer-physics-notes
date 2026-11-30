@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "scope": "Actual source IDs, time bounds and major-heading links; not AV verification",
+  "timestamp_links": [
+    {
+      "lecture": 36,
+      "seconds": 365,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "lecture": 36,
+      "seconds": 1248,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "lecture": 37,
+      "seconds": 24,
+      "video_id": "ncaFLLDcsEA"
+    },
+    {
+      "lecture": 37,
+      "seconds": 694,
+      "video_id": "ncaFLLDcsEA"
+    },
+    {
+      "lecture": 38,
+      "seconds": 24,
+      "video_id": "Bp-nYv6GwiE"
+    },
+    {
+      "lecture": 38,
+      "seconds": 321,
+      "video_id": "Bp-nYv6GwiE"
+    },
+    {
+      "lecture": 39,
+      "seconds": 307,
+      "video_id": "uKuBs0ZgXik"
+    },
+    {
+      "lecture": 39,
+      "seconds": 1160,
+      "video_id": "uKuBs0ZgXik"
+    },
+    {
+      "lecture": 40,
+      "seconds": 117,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "lecture": 36,
+      "seconds": 511,
+      "video_id": "Bx0c3yyN8i0"
+    },
+    {
+      "lecture": 40,
+      "seconds": 530,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "lecture": 40,
+      "seconds": 1070,
+      "video_id": "DQ_HLefO6Z8"
+    },
+    {
+      "lecture": 40,
+      "seconds": 712,
+      "video_id": "DQ_HLefO6Z8"
+    }
+  ],
+  "rendered_math": {
+    "desktop": 244,
+    "mobile": 244,
+    "math_errors": 0,
+    "inline_scrollbars_visible": 0,
+    "page_overflow": false,
+    "wide_inline_desktop": 10,
+    "wide_inline_mobile": 18,
+    "wide_display_mobile": 8
+  },
+  "visual_review": "Viewed both computed PNG figures and mobile viewport showing joint innovation equations and code-copy feedback. Static and DOM report module-09-validation.json passed.",
+  "final_prose_words_after_spacing": 4494,
+  "final_combined_receipt": "root-modules-09-11-final.json"
+}

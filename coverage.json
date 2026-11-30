@@ -1,0 +1,286 @@
+[
+  {
+    "module": 1,
+    "title": "Molecules, populations, and useful coarse graining",
+    "lectures": [
+      1,
+      2,
+      3
+    ],
+    "reader": "chapters/01-populations.html",
+    "markdown": "chapters/01-populations.md",
+    "source_map": "sources/module-01-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 140,
+    "worked_solutions": 6,
+    "figures": 1
+  },
+  {
+    "module": 2,
+    "title": "Random walks and local directional correlations",
+    "lectures": [
+      4,
+      5,
+      6
+    ],
+    "reader": "chapters/02-random-walks.html",
+    "markdown": "chapters/02-random-walks.md",
+    "source_map": "sources/module-02-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 200,
+    "worked_solutions": 6,
+    "figures": 1
+  },
+  {
+    "module": 3,
+    "title": "Semiflexible chains and Gaussian distributions",
+    "lectures": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "reader": "chapters/03-semiflexible-gaussian.html",
+    "markdown": "chapters/03-semiflexible-gaussian.md",
+    "source_map": "sources/module-03-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 153,
+    "worked_solutions": 6,
+    "figures": 2
+  },
+  {
+    "module": 4,
+    "title": "Entropic elasticity, diffusion, and chain size",
+    "lectures": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "reader": "chapters/04-elasticity-size.html",
+    "markdown": "chapters/04-elasticity-size.md",
+    "source_map": "sources/module-04-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 189,
+    "worked_solutions": 6,
+    "figures": 1
+  },
+  {
+    "module": 5,
+    "title": "Interactions, solvent quality, scaling, and shape",
+    "lectures": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "reader": "chapters/05-solvent-scaling.html",
+    "markdown": "chapters/05-solvent-scaling.md",
+    "source_map": "sources/module-05-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 304,
+    "worked_solutions": 8,
+    "figures": 2
+  },
+  {
+    "module": 6,
+    "title": "Order, scattering, and Monte Carlo inference",
+    "lectures": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "reader": "chapters/06-structure-monte-carlo.html",
+    "markdown": "chapters/06-structure-monte-carlo.md",
+    "source_map": "sources/module-06-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 266,
+    "worked_solutions": 9,
+    "figures": 1
+  },
+  {
+    "module": 7,
+    "title": "Molecular dynamics and solution thermodynamics",
+    "lectures": [
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "reader": "chapters/07-thermodynamics.html",
+    "markdown": "chapters/07-thermodynamics.md",
+    "source_map": "sources/module-07-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 261,
+    "worked_solutions": 9,
+    "figures": 2
+  },
+  {
+    "module": 8,
+    "title": "Lattice entropy and polymer phase behavior",
+    "lectures": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "reader": "chapters/08-phase-behavior.html",
+    "markdown": "chapters/08-phase-behavior.md",
+    "source_map": "sources/module-08-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 270,
+    "worked_solutions": 9,
+    "figures": 2
+  },
+  {
+    "module": 9,
+    "title": "Brownian motion and fluctuation-dissipation",
+    "lectures": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "reader": "chapters/09-brownian-motion.html",
+    "markdown": "chapters/09-brownian-motion.md",
+    "source_map": "sources/module-09-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 244,
+    "worked_solutions": 9,
+    "figures": 2
+  },
+  {
+    "module": 10,
+    "title": "Rouse modes and free-draining dynamics",
+    "lectures": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "reader": "chapters/10-rouse.html",
+    "markdown": "chapters/10-rouse.md",
+    "source_map": "sources/module-10-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 193,
+    "worked_solutions": 9,
+    "figures": 2
+  },
+  {
+    "module": 11,
+    "title": "Hydrodynamic interactions and the Zimm model",
+    "lectures": [
+      46,
+      47
+    ],
+    "reader": "chapters/11-zimm.html",
+    "markdown": "chapters/11-zimm.md",
+    "source_map": "sources/module-11-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 168,
+    "worked_solutions": 8,
+    "figures": 2
+  },
+  {
+    "module": 12,
+    "title": "Continuum kinematics and material response",
+    "lectures": [
+      48,
+      49
+    ],
+    "reader": "chapters/12-continuum.html",
+    "markdown": "chapters/12-continuum.md",
+    "source_map": "sources/module-12-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 160,
+    "worked_solutions": 7,
+    "figures": 1
+  },
+  {
+    "module": 13,
+    "title": "Rubber elasticity and polymer networks",
+    "lectures": [
+      50,
+      51
+    ],
+    "reader": "chapters/13-rubber-networks.html",
+    "markdown": "chapters/13-rubber-networks.md",
+    "source_map": "sources/module-13-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 143,
+    "worked_solutions": 7,
+    "figures": 1
+  },
+  {
+    "module": 14,
+    "title": "Microscopic stress and molecular constitutive models",
+    "lectures": [
+      52,
+      53
+    ],
+    "reader": "chapters/14-microscopic-stress.html",
+    "markdown": "chapters/14-microscopic-stress.md",
+    "source_map": "sources/module-14-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 117,
+    "worked_solutions": 7,
+    "figures": 1
+  },
+  {
+    "module": 15,
+    "title": "Entanglements, tubes, and reptation",
+    "lectures": [
+      54,
+      55
+    ],
+    "reader": "chapters/15-entanglements.html",
+    "markdown": "chapters/15-entanglements.md",
+    "source_map": "sources/module-15-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 130,
+    "worked_solutions": 8,
+    "figures": 1
+  },
+  {
+    "module": 16,
+    "title": "Rheometry and viscoelastic relaxation",
+    "lectures": [
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "reader": "chapters/16-rheology.html",
+    "markdown": "chapters/16-rheology.md",
+    "source_map": "sources/module-16-map.md",
+    "source_read": "Full selected captions",
+    "review": "separate_ai_scientific_review",
+    "formulas": 189,
+    "worked_solutions": 9,
+    "figures": 1
+  }
+]

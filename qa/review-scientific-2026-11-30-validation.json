@@ -1,0 +1,984 @@
+{
+  "review_type": "assistant_self_review",
+  "static": [
+    {
+      "page": "01-populations.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\01-populations.html: 140 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\01-populations.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\01-populations.html: 8 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\01-populations.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\01-populations.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\01-populations.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "01-populations.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\01-populations.html: 1 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\04-elasticity-size.html: 195 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\04-elasticity-size.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\04-elasticity-size.html: 9 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\04-elasticity-size.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\04-elasticity-size.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\04-elasticity-size.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "04-elasticity-size.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\04-elasticity-size.html: 1 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\05-solvent-scaling.html: 307 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\05-solvent-scaling.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\05-solvent-scaling.html: 10 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\05-solvent-scaling.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\05-solvent-scaling.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\05-solvent-scaling.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "05-solvent-scaling.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\05-solvent-scaling.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\06-structure-monte-carlo.html: 270 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\06-structure-monte-carlo.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\06-structure-monte-carlo.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\06-structure-monte-carlo.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\06-structure-monte-carlo.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\06-structure-monte-carlo.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "06-structure-monte-carlo.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\06-structure-monte-carlo.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\08-phase-behavior.html: 270 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\08-phase-behavior.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\08-phase-behavior.html: 12 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\08-phase-behavior.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\08-phase-behavior.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\08-phase-behavior.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "08-phase-behavior.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\08-phase-behavior.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\10-rouse.html: 193 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\10-rouse.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\10-rouse.html: 11 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\10-rouse.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\10-rouse.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\10-rouse.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "10-rouse.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\10-rouse.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\12-continuum.html: 168 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\12-continuum.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\12-continuum.html: 9 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\12-continuum.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\12-continuum.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\12-continuum.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "12-continuum.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\12-continuum.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\13-rubber-networks.html: 145 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\13-rubber-networks.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\13-rubber-networks.html: 8 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\13-rubber-networks.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\13-rubber-networks.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\13-rubber-networks.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "13-rubber-networks.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\13-rubber-networks.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\14-microscopic-stress.html: 118 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\14-microscopic-stress.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\14-microscopic-stress.html: 8 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\14-microscopic-stress.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\14-microscopic-stress.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\14-microscopic-stress.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "14-microscopic-stress.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\14-microscopic-stress.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\15-entanglements.html: 134 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\15-entanglements.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\15-entanglements.html: 8 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\15-entanglements.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\15-entanglements.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\15-entanglements.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "15-entanglements.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\15-entanglements.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "checktex.py",
+      "exit": 0,
+      "output": "[checktex] chapters\\16-rheology.html: 193 math segment(s), 0 issue(s)\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "checklt.py",
+      "exit": 0,
+      "output": "[checklt] chapters\\16-rheology.html: 0 math segment(s) with raw < or >\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "check_links.py",
+      "exit": 0,
+      "output": "[check_links] chapters\\16-rheology.html: 11 internal link(s), 0 broken; 0 unlinked section ref(s)\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "check_svg.py",
+      "exit": 0,
+      "output": "[check_svg] chapters\\16-rheology.html: 0 hard issue(s), 0 advisory\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "check_prose.py",
+      "exit": 0,
+      "output": "[check_prose] chapters\\16-rheology.html: 0 advisory prose flag(s)\n  (advisory \u2014 verify each; then read every paragraph aloud, generator-script prose included)\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "check_proofs.py",
+      "exit": 0,
+      "output": "[check_proofs] chapters\\16-rheology.html: 0 asserted proposition(s) (no adjacent .proof)\n  every proposition/theorem/lemma is proved. (Still eyeball boxed .keyresult siblings \u2014 an unproved sibling law is a judgement call this can't see.)\n"
+    },
+    {
+      "page": "16-rheology.html",
+      "check": "check_code.py",
+      "exit": 0,
+      "output": "[check_code] chapters\\16-rheology.html: 0 Python code block(s) checked (pycodestyle); 0 issue(s).\n"
+    }
+  ],
+  "browser": [
+    {
+      "pageWidth": 1440,
+      "math": 0,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [],
+      "background": "rgb(18, 24, 28)",
+      "page": "index.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "pageWidth": 390,
+      "math": 0,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [],
+      "background": "rgb(18, 24, 28)",
+      "page": "index.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false
+    },
+    {
+      "pageWidth": 1440,
+      "math": 140,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/01-populations.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 140,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/01-populations.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 195,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/04-elasticity-size.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 195,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/04-elasticity-size.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 307,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        },
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/05-solvent-scaling.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 307,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        },
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/05-solvent-scaling.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 270,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/06-structure-monte-carlo.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 270,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/06-structure-monte-carlo.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 270,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        },
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/08-phase-behavior.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 270,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        },
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/08-phase-behavior.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 193,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        },
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/10-rouse.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 193,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        },
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/10-rouse.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 168,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/12-continuum.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 168,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/12-continuum.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 145,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/13-rubber-networks.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 145,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/13-rubber-networks.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 118,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/14-microscopic-stress.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 118,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/14-microscopic-stress.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 134,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/15-entanglements.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 134,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/15-entanglements.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 1440,
+      "math": 193,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": false,
+          "pans": false
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/16-rheology.html",
+      "width": 1440,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    },
+    {
+      "pageWidth": 390,
+      "math": 193,
+      "mathErrors": 0,
+      "brokenImages": 0,
+      "figureScrolling": [
+        {
+          "wide": true,
+          "pans": true
+        }
+      ],
+      "background": "rgb(18, 24, 28)",
+      "page": "chapters/16-rheology.html",
+      "width": 390,
+      "errors": [],
+      "failedRequests": [],
+      "remoteRequests": [],
+      "overflow": false,
+      "solutionOpens": true,
+      "copyFeedback": true
+    }
+  ],
+  "scope": "Mechanical checks do not establish scientific completeness."
+}

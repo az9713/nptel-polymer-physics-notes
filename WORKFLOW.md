@@ -1,0 +1,15 @@
+# Production workflow
+
+This edition follows the nine-pass source-to-textbook workflow of the [path integral methods edition](https://github.com/az9713/nptel-path-integral-methods-notes). The passes below describe what this course actually did; the records named in each pass are in this repository unless marked private.
+
+1. Inventory the supplied playlist: 61 entries, 60 numbered lectures and one promotional introduction, which is excluded. Match each lecture to the official NPTEL lesson list (course 103107139).
+2. Acquire English caption tracks and metadata without recordings. Lectures 1–12, 14 and 15 use official NPTEL VTT files; the other 46 use the YouTube uploader's English track. The official metadata links one VTT file to lectures 12 and 13; that file covers lecture 12, so lecture 13 uses its YouTube track. Raw captions and normalized timestamped transcripts stay private; `source-manifest.json` keeps their hashes, cue counts and endpoint coverage. No recording was downloaded.
+3. Read every selected caption track in full and in sequence before drafting its module. Record a section-level span map, caption corrections and teaching extensions in `sources/module-NN-map.md`. `scripts/build_reader.py` renders all 16 ledgers, with timestamp links, as `source-map.html`.
+4. Fix a 16-module outline (`course-plan.json`) that keeps the lecture order. Complete module 1 as the calibration exemplar before extending.
+5. Write each chapter directly in HTML: definitions, stated assumptions, derivations, worked numerical examples, 6–9 exercises with worked solutions, computed figures and one executable laboratory. Check primary references where accessible and record access limits in the module ledger. `scripts/build_reader.py` exports the Markdown mirrors and the index.
+6. After authoring with assistant self-review, run a separate AI scientific review: five reviewer agents that did not write the course read all chapters, laboratories and source maps; a coordinating editor checked each of the 25 repairs. Bind reviewed file digests in `qa/review-hashes.json`. AI editorial review is not human subject-expert certification.
+7. Audit coverage and depth against the earlier editions: a module 1 exercise top-up (five to six solutions), HTML/Markdown TeX parity, timestamp bounds and source-hash checks (`qa/final-integrity.json`, `qa/final-source-content-audit.json`).
+8. Build a static dark-mode reader with locally bundled MathJax. Run every laboratory, check local links, rendered mathematics, overflow and controls at desktop and mobile widths, and rebuild from public files without captions (`tools/check.py`, `tools/browser_check.py`).
+9. Inspect the staged public tree for private sources, media and personal paths, and commit. Push and GitHub Pages deployment through the checked workflow follow a separate audit of that commit. Retain transcripts privately; do not retain downloaded recordings.
+
+Caption reading is not a comprehensive audiovisual audit. Supplementary constructions are distinguished from what the captions establish.
